@@ -1,0 +1,3419 @@
+{
+ "source": "Kalshi public API + Sportradar NBA trial, pulled 2026-12-15",
+ "id": "KXNBAGAME-26DEC15SASCLE",
+ "sportradarId": "4f6ee69d-8875-42b2-a447-83d9f54152c7",
+ "status": "created",
+ "scheduled": "2026-12-16T01:00:00+00:00",
+ "home": {
+  "alias": "CLE",
+  "market": "Cleveland",
+  "name": "Cavaliers",
+  "points": 0,
+  "logo": "https://assets.kalshi.com/structured_targets/NBA_CLE_Official_Light.webp",
+  "color": "#265CFF",
+  "record": "10-15",
+  "streak": "L3",
+  "confRank": 9,
+  "conference": "East",
+  "home": "7-7",
+  "road": "3-8",
+  "last10": "2-8"
+ },
+ "away": {
+  "alias": "SAS",
+  "market": "San Antonio",
+  "name": "Spurs",
+  "points": 0,
+  "logo": "https://assets.kalshi.com/structured_targets/NBA_SAS_Official_Light.webp",
+  "color": "#AA00FF",
+  "record": "21-5",
+  "streak": "W4",
+  "confRank": 1,
+  "conference": "West",
+  "home": "11-3",
+  "road": "10-2",
+  "last10": "8-2"
+ },
+ "lines": {
+  "winner": {
+   "event_ticker": "KXNBAGAME-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland",
+   "markets": [
+    {
+     "ticker": "KXNBAGAME-26DEC15SASCLE-SAS",
+     "yes_sub_title": "San Antonio",
+     "yes_ask_dollars": "0.6900",
+     "no_ask_dollars": "0.3300",
+     "last_price_dollars": "0.6900",
+     "previous_price_dollars": "0.6300",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAGAME-26DEC15SASCLE-CLE",
+     "yes_sub_title": "Cleveland",
+     "yes_ask_dollars": "0.3300",
+     "no_ask_dollars": "0.6800",
+     "last_price_dollars": "0.3300",
+     "previous_price_dollars": "0.3700",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  },
+  "spread": {
+   "event_ticker": "KXNBASPREAD-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland: Spread",
+   "markets": [
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE24",
+     "yes_sub_title": "Cleveland wins by over 23.5 points",
+     "yes_ask_dollars": "0.0300",
+     "no_ask_dollars": "0.9900",
+     "last_price_dollars": "0.0100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE22",
+     "yes_sub_title": "Cleveland wins by over 21.5 points",
+     "yes_ask_dollars": "0.0300",
+     "no_ask_dollars": "0.9800",
+     "last_price_dollars": "0.0300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE20",
+     "yes_sub_title": "Cleveland wins by over 19.5 points",
+     "yes_ask_dollars": "0.0400",
+     "no_ask_dollars": "0.9800",
+     "last_price_dollars": "0.0300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE18",
+     "yes_sub_title": "Cleveland wins by over 17.5 points",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE16",
+     "yes_sub_title": "Cleveland wins by over 15.5 points",
+     "yes_ask_dollars": "0.0700",
+     "no_ask_dollars": "0.9500",
+     "last_price_dollars": "0.0600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE14",
+     "yes_sub_title": "Cleveland wins by over 13.5 points",
+     "yes_ask_dollars": "0.0900",
+     "no_ask_dollars": "0.9300",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE12",
+     "yes_sub_title": "Cleveland wins by over 11.5 points",
+     "yes_ask_dollars": "0.1100",
+     "no_ask_dollars": "0.9100",
+     "last_price_dollars": "0.1100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE10",
+     "yes_sub_title": "Cleveland wins by over 9.5 points",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.1300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE8",
+     "yes_sub_title": "Cleveland wins by over 7.5 points",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8400",
+     "last_price_dollars": "0.1800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE6",
+     "yes_sub_title": "Cleveland wins by over 5.5 points",
+     "yes_ask_dollars": "0.2200",
+     "no_ask_dollars": "0.7900",
+     "last_price_dollars": "0.2100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE4",
+     "yes_sub_title": "Cleveland wins by over 3.5 points",
+     "yes_ask_dollars": "0.2700",
+     "no_ask_dollars": "0.7500",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE3",
+     "yes_sub_title": "Cleveland wins by over 2.5 points",
+     "yes_ask_dollars": "0.2900",
+     "no_ask_dollars": "0.7200",
+     "last_price_dollars": "0.2900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-CLE2",
+     "yes_sub_title": "Cleveland wins by over 1.5 points",
+     "yes_ask_dollars": "0.3100",
+     "no_ask_dollars": "0.7000",
+     "last_price_dollars": "0.3300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS2",
+     "yes_sub_title": "San Antonio wins by over 1.5 points",
+     "yes_ask_dollars": "0.6500",
+     "no_ask_dollars": "0.3600",
+     "last_price_dollars": "0.6600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS3",
+     "yes_sub_title": "San Antonio wins by over 2.5 points",
+     "yes_ask_dollars": "0.6200",
+     "no_ask_dollars": "0.3900",
+     "last_price_dollars": "0.6200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS4",
+     "yes_sub_title": "San Antonio wins by over 3.5 points",
+     "yes_ask_dollars": "0.5900",
+     "no_ask_dollars": "0.4200",
+     "last_price_dollars": "0.5900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS5",
+     "yes_sub_title": "San Antonio wins by over 4.5 points",
+     "yes_ask_dollars": "0.5600",
+     "no_ask_dollars": "0.4600",
+     "last_price_dollars": "0.5600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS6",
+     "yes_sub_title": "San Antonio wins by over 5.5 points",
+     "yes_ask_dollars": "0.5200",
+     "no_ask_dollars": "0.4900",
+     "last_price_dollars": "0.5200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS7",
+     "yes_sub_title": "San Antonio wins by over 6.5 points",
+     "yes_ask_dollars": "0.4800",
+     "no_ask_dollars": "0.5300",
+     "last_price_dollars": "0.4800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS8",
+     "yes_sub_title": "San Antonio wins by over 7.5 points",
+     "yes_ask_dollars": "0.4400",
+     "no_ask_dollars": "0.5700",
+     "last_price_dollars": "0.4400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS9",
+     "yes_sub_title": "San Antonio wins by over 8.5 points",
+     "yes_ask_dollars": "0.4100",
+     "no_ask_dollars": "0.6000",
+     "last_price_dollars": "0.4100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS10",
+     "yes_sub_title": "San Antonio wins by over 9.5 points",
+     "yes_ask_dollars": "0.3800",
+     "no_ask_dollars": "0.6300",
+     "last_price_dollars": "0.3800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS11",
+     "yes_sub_title": "San Antonio wins by over 10.5 points",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS13",
+     "yes_sub_title": "San Antonio wins by over 12.5 points",
+     "yes_ask_dollars": "0.2900",
+     "no_ask_dollars": "0.7200",
+     "last_price_dollars": "0.2800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS15",
+     "yes_sub_title": "San Antonio wins by over 14.5 points",
+     "yes_ask_dollars": "0.2500",
+     "no_ask_dollars": "0.7700",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS17",
+     "yes_sub_title": "San Antonio wins by over 16.5 points",
+     "yes_ask_dollars": "0.2000",
+     "no_ask_dollars": "0.8100",
+     "last_price_dollars": "0.2000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS19",
+     "yes_sub_title": "San Antonio wins by over 18.5 points",
+     "yes_ask_dollars": "0.1700",
+     "no_ask_dollars": "0.8500",
+     "last_price_dollars": "0.1700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS21",
+     "yes_sub_title": "San Antonio wins by over 20.5 points",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.1100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS23",
+     "yes_sub_title": "San Antonio wins by over 22.5 points",
+     "yes_ask_dollars": "0.1100",
+     "no_ask_dollars": "0.9200",
+     "last_price_dollars": "0.1000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS25",
+     "yes_sub_title": "San Antonio wins by over 24.5 points",
+     "yes_ask_dollars": "0.0900",
+     "no_ask_dollars": "0.9400",
+     "last_price_dollars": "0.0600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS27",
+     "yes_sub_title": "San Antonio wins by over 26.5 points",
+     "yes_ask_dollars": "0.0700",
+     "no_ask_dollars": "0.9500",
+     "last_price_dollars": "0.0500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS29",
+     "yes_sub_title": "San Antonio wins by over 28.5 points",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9600",
+     "last_price_dollars": "0.0400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBASPREAD-26DEC15SASCLE-SAS31",
+     "yes_sub_title": "San Antonio wins by over 30.5 points",
+     "yes_ask_dollars": "0.0400",
+     "no_ask_dollars": "0.9800",
+     "last_price_dollars": "0.0300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  },
+  "total": {
+   "event_ticker": "KXNBATOTAL-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland: Total Points",
+   "markets": [
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-200",
+     "yes_sub_title": "Over 199.5 points",
+     "yes_ask_dollars": "0.9200",
+     "no_ask_dollars": "0.0900",
+     "last_price_dollars": "0.9300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-202",
+     "yes_sub_title": "Over 201.5 points",
+     "yes_ask_dollars": "0.9000",
+     "no_ask_dollars": "0.1100",
+     "last_price_dollars": "0.9300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-204",
+     "yes_sub_title": "Over 203.5 points",
+     "yes_ask_dollars": "0.8900",
+     "no_ask_dollars": "0.1300",
+     "last_price_dollars": "0.9100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-206",
+     "yes_sub_title": "Over 205.5 points",
+     "yes_ask_dollars": "0.8700",
+     "no_ask_dollars": "0.1400",
+     "last_price_dollars": "0.8700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-208",
+     "yes_sub_title": "Over 207.5 points",
+     "yes_ask_dollars": "0.8300",
+     "no_ask_dollars": "0.1800",
+     "last_price_dollars": "0.8400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-210",
+     "yes_sub_title": "Over 209.5 points",
+     "yes_ask_dollars": "0.8000",
+     "no_ask_dollars": "0.2100",
+     "last_price_dollars": "0.8100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-212",
+     "yes_sub_title": "Over 211.5 points",
+     "yes_ask_dollars": "0.7600",
+     "no_ask_dollars": "0.2500",
+     "last_price_dollars": "0.7700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-214",
+     "yes_sub_title": "Over 213.5 points",
+     "yes_ask_dollars": "0.7300",
+     "no_ask_dollars": "0.2900",
+     "last_price_dollars": "0.7400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-216",
+     "yes_sub_title": "Over 215.5 points",
+     "yes_ask_dollars": "0.6800",
+     "no_ask_dollars": "0.3300",
+     "last_price_dollars": "0.7000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-218",
+     "yes_sub_title": "Over 217.5 points",
+     "yes_ask_dollars": "0.6400",
+     "no_ask_dollars": "0.3700",
+     "last_price_dollars": "0.6500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-220",
+     "yes_sub_title": "Over 219.5 points",
+     "yes_ask_dollars": "0.6000",
+     "no_ask_dollars": "0.4100",
+     "last_price_dollars": "0.6000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-222",
+     "yes_sub_title": "Over 221.5 points",
+     "yes_ask_dollars": "0.5500",
+     "no_ask_dollars": "0.4600",
+     "last_price_dollars": "0.5500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-224",
+     "yes_sub_title": "Over 223.5 points",
+     "yes_ask_dollars": "0.4800",
+     "no_ask_dollars": "0.5300",
+     "last_price_dollars": "0.4800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-226",
+     "yes_sub_title": "Over 225.5 points",
+     "yes_ask_dollars": "0.4400",
+     "no_ask_dollars": "0.5700",
+     "last_price_dollars": "0.4400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-228",
+     "yes_sub_title": "Over 227.5 points",
+     "yes_ask_dollars": "0.4000",
+     "no_ask_dollars": "0.6100",
+     "last_price_dollars": "0.3900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-230",
+     "yes_sub_title": "Over 229.5 points",
+     "yes_ask_dollars": "0.3600",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-232",
+     "yes_sub_title": "Over 231.5 points",
+     "yes_ask_dollars": "0.3200",
+     "no_ask_dollars": "0.7000",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-234",
+     "yes_sub_title": "Over 233.5 points",
+     "yes_ask_dollars": "0.2900",
+     "no_ask_dollars": "0.7400",
+     "last_price_dollars": "0.3000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-236",
+     "yes_sub_title": "Over 235.5 points",
+     "yes_ask_dollars": "0.2400",
+     "no_ask_dollars": "0.7700",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-238",
+     "yes_sub_title": "Over 237.5 points",
+     "yes_ask_dollars": "0.2100",
+     "no_ask_dollars": "0.8000",
+     "last_price_dollars": "0.1900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-240",
+     "yes_sub_title": "Over 239.5 points",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8300",
+     "last_price_dollars": "0.1900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-242",
+     "yes_sub_title": "Over 241.5 points",
+     "yes_ask_dollars": "0.1500",
+     "no_ask_dollars": "0.8600",
+     "last_price_dollars": "0.1500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-244",
+     "yes_sub_title": "Over 243.5 points",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.1600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-246",
+     "yes_sub_title": "Over 245.5 points",
+     "yes_ask_dollars": "0.1100",
+     "no_ask_dollars": "0.9000",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-248",
+     "yes_sub_title": "Over 247.5 points",
+     "yes_ask_dollars": "0.0900",
+     "no_ask_dollars": "0.9200",
+     "last_price_dollars": "0.1000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-250",
+     "yes_sub_title": "Over 249.5 points",
+     "yes_ask_dollars": "0.0800",
+     "no_ask_dollars": "0.9400",
+     "last_price_dollars": "0.0800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-252",
+     "yes_sub_title": "Over 251.5 points",
+     "yes_ask_dollars": "0.0600",
+     "no_ask_dollars": "0.9500",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-254",
+     "yes_sub_title": "Over 253.5 points",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9600",
+     "last_price_dollars": "0.0500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBATOTAL-26DEC15SASCLE-256",
+     "yes_sub_title": "Over 255.5 points",
+     "yes_ask_dollars": "0.0400",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  }
+ },
+ "props": {
+  "points": {
+   "event_ticker": "KXNBAPTS-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland: Points",
+   "markets": [
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASSCASTLE5-10",
+     "yes_sub_title": "Stephon Castle: 10+",
+     "yes_ask_dollars": "0.8900",
+     "no_ask_dollars": "0.1200",
+     "last_price_dollars": "0.8900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASSCASTLE5-15",
+     "yes_sub_title": "Stephon Castle: 15+",
+     "yes_ask_dollars": "0.6900",
+     "no_ask_dollars": "0.3200",
+     "last_price_dollars": "0.6900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASSCASTLE5-20",
+     "yes_sub_title": "Stephon Castle: 20+",
+     "yes_ask_dollars": "0.4100",
+     "no_ask_dollars": "0.6000",
+     "last_price_dollars": "0.4100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASSCASTLE5-25",
+     "yes_sub_title": "Stephon Castle: 25+",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8300",
+     "last_price_dollars": "0.1800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASJCHAMPAGNIE30-5",
+     "yes_sub_title": "Julian Champagnie: 5+",
+     "yes_ask_dollars": "0.8600",
+     "no_ask_dollars": "0.1500",
+     "last_price_dollars": "0.8500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASJCHAMPAGNIE30-10",
+     "yes_sub_title": "Julian Champagnie: 10+",
+     "yes_ask_dollars": "0.5600",
+     "no_ask_dollars": "0.4500",
+     "last_price_dollars": "0.5600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASJCHAMPAGNIE30-15",
+     "yes_sub_title": "Julian Champagnie: 15+",
+     "yes_ask_dollars": "0.2600",
+     "no_ask_dollars": "0.7500",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASJCHAMPAGNIE30-20",
+     "yes_sub_title": "Julian Champagnie: 20+",
+     "yes_ask_dollars": "0.0900",
+     "no_ask_dollars": "0.9200",
+     "last_price_dollars": "0.0900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDVASSELL24-10",
+     "yes_sub_title": "Devin Vassell: 10+",
+     "yes_ask_dollars": "0.7000",
+     "no_ask_dollars": "0.3100",
+     "last_price_dollars": "0.7000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDVASSELL24-15",
+     "yes_sub_title": "Devin Vassell: 15+",
+     "yes_ask_dollars": "0.3700",
+     "no_ask_dollars": "0.6400",
+     "last_price_dollars": "0.3700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDVASSELL24-20",
+     "yes_sub_title": "Devin Vassell: 20+",
+     "yes_ask_dollars": "0.1500",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASVWEMBANYAMA1-25",
+     "yes_sub_title": "Victor Wembanyama: 25+",
+     "yes_ask_dollars": "0.8300",
+     "no_ask_dollars": "0.1800",
+     "last_price_dollars": "0.8200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASVWEMBANYAMA1-30",
+     "yes_sub_title": "Victor Wembanyama: 30+",
+     "yes_ask_dollars": "0.6400",
+     "no_ask_dollars": "0.3700",
+     "last_price_dollars": "0.6400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASVWEMBANYAMA1-35",
+     "yes_sub_title": "Victor Wembanyama: 35+",
+     "yes_ask_dollars": "0.4100",
+     "no_ask_dollars": "0.6000",
+     "last_price_dollars": "0.4200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASVWEMBANYAMA1-40",
+     "yes_sub_title": "Victor Wembanyama: 40+",
+     "yes_ask_dollars": "0.2200",
+     "no_ask_dollars": "0.7900",
+     "last_price_dollars": "0.2200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASTHARRIS23-5",
+     "yes_sub_title": "Tobias Harris: 5+",
+     "yes_ask_dollars": "0.7800",
+     "no_ask_dollars": "0.2300",
+     "last_price_dollars": "0.7800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASTHARRIS23-10",
+     "yes_sub_title": "Tobias Harris: 10+",
+     "yes_ask_dollars": "0.4100",
+     "no_ask_dollars": "0.6000",
+     "last_price_dollars": "0.4200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASTHARRIS23-15",
+     "yes_sub_title": "Tobias Harris: 15+",
+     "yes_ask_dollars": "0.1600",
+     "no_ask_dollars": "0.8500",
+     "last_price_dollars": "0.1700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDHARPER2-10",
+     "yes_sub_title": "Dylan Harper: 10+",
+     "yes_ask_dollars": "0.9000",
+     "no_ask_dollars": "0.1100",
+     "last_price_dollars": "0.9000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDHARPER2-15",
+     "yes_sub_title": "Dylan Harper: 15+",
+     "yes_ask_dollars": "0.7000",
+     "no_ask_dollars": "0.3100",
+     "last_price_dollars": "0.7200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDHARPER2-20",
+     "yes_sub_title": "Dylan Harper: 20+",
+     "yes_ask_dollars": "0.4200",
+     "no_ask_dollars": "0.5900",
+     "last_price_dollars": "0.4100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-SASDHARPER2-25",
+     "yes_sub_title": "Dylan Harper: 25+",
+     "yes_ask_dollars": "0.2000",
+     "no_ask_dollars": "0.8100",
+     "last_price_dollars": "0.2000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLESMERRILL5-5",
+     "yes_sub_title": "Sam Merrill: 5+",
+     "yes_ask_dollars": "0.7400",
+     "no_ask_dollars": "0.2700",
+     "last_price_dollars": "0.7400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLESMERRILL5-10",
+     "yes_sub_title": "Sam Merrill: 10+",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6700",
+     "last_price_dollars": "0.3300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLESMERRILL5-15",
+     "yes_sub_title": "Sam Merrill: 15+",
+     "yes_ask_dollars": "0.1200",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJALLEN31-10",
+     "yes_sub_title": "Jarrett Allen: 10+",
+     "yes_ask_dollars": "0.6800",
+     "no_ask_dollars": "0.3300",
+     "last_price_dollars": "0.6800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJALLEN31-15",
+     "yes_sub_title": "Jarrett Allen: 15+",
+     "yes_ask_dollars": "0.3400",
+     "no_ask_dollars": "0.6700",
+     "last_price_dollars": "0.3300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJALLEN31-20",
+     "yes_sub_title": "Jarrett Allen: 20+",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEDMITCHELL45-15",
+     "yes_sub_title": "Donovan Mitchell: 15+",
+     "yes_ask_dollars": "0.9100",
+     "no_ask_dollars": "0.1000",
+     "last_price_dollars": "0.9100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEDMITCHELL45-20",
+     "yes_sub_title": "Donovan Mitchell: 20+",
+     "yes_ask_dollars": "0.7700",
+     "no_ask_dollars": "0.2500",
+     "last_price_dollars": "0.7700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEDMITCHELL45-25",
+     "yes_sub_title": "Donovan Mitchell: 25+",
+     "yes_ask_dollars": "0.5600",
+     "no_ask_dollars": "0.4500",
+     "last_price_dollars": "0.5600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEDMITCHELL45-30",
+     "yes_sub_title": "Donovan Mitchell: 30+",
+     "yes_ask_dollars": "0.3100",
+     "no_ask_dollars": "0.7000",
+     "last_price_dollars": "0.3000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEDMITCHELL45-35",
+     "yes_sub_title": "Donovan Mitchell: 35+",
+     "yes_ask_dollars": "0.1600",
+     "no_ask_dollars": "0.8600",
+     "last_price_dollars": "0.1100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEPWATSON8-5",
+     "yes_sub_title": "Peyton Watson: 5+",
+     "yes_ask_dollars": "0.8700",
+     "no_ask_dollars": "0.1400",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEPWATSON8-10",
+     "yes_sub_title": "Peyton Watson: 10+",
+     "yes_ask_dollars": "0.5900",
+     "no_ask_dollars": "0.4200",
+     "last_price_dollars": "0.5600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEPWATSON8-15",
+     "yes_sub_title": "Peyton Watson: 15+",
+     "yes_ask_dollars": "0.2900",
+     "no_ask_dollars": "0.7300",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEPWATSON8-20",
+     "yes_sub_title": "Peyton Watson: 20+",
+     "yes_ask_dollars": "0.1100",
+     "no_ask_dollars": "0.9000",
+     "last_price_dollars": "0.0800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJHARDEN1-10",
+     "yes_sub_title": "James Harden: 10+",
+     "yes_ask_dollars": "0.9000",
+     "no_ask_dollars": "0.1200",
+     "last_price_dollars": "0.8900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJHARDEN1-15",
+     "yes_sub_title": "James Harden: 15+",
+     "yes_ask_dollars": "0.6900",
+     "no_ask_dollars": "0.3300",
+     "last_price_dollars": "0.6600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJHARDEN1-20",
+     "yes_sub_title": "James Harden: 20+",
+     "yes_ask_dollars": "0.3900",
+     "no_ask_dollars": "0.6200",
+     "last_price_dollars": "0.3800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEJHARDEN1-25",
+     "yes_sub_title": "James Harden: 25+",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8300",
+     "last_price_dollars": "0.1700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-10",
+     "yes_sub_title": "Evan Mobley: 10+",
+     "yes_ask_dollars": "0.8200",
+     "no_ask_dollars": "0.1900",
+     "last_price_dollars": "0.8200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-15",
+     "yes_sub_title": "Evan Mobley: 15+",
+     "yes_ask_dollars": "0.5300",
+     "no_ask_dollars": "0.4800",
+     "last_price_dollars": "0.5300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-20",
+     "yes_sub_title": "Evan Mobley: 20+",
+     "yes_ask_dollars": "0.2600",
+     "no_ask_dollars": "0.7600",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAPTS-26DEC15SASCLE-CLEEMOBLEY4-25",
+     "yes_sub_title": "Evan Mobley: 25+",
+     "yes_ask_dollars": "0.1000",
+     "no_ask_dollars": "0.9200",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  },
+  "rebounds": {
+   "event_ticker": "KXNBAREB-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland: Rebounds",
+   "markets": [
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASSCASTLE5-2",
+     "yes_sub_title": "Stephon Castle: 2+",
+     "yes_ask_dollars": "0.9600",
+     "no_ask_dollars": "0.0500",
+     "last_price_dollars": "0.9600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASSCASTLE5-4",
+     "yes_sub_title": "Stephon Castle: 4+",
+     "yes_ask_dollars": "0.7900",
+     "no_ask_dollars": "0.2200",
+     "last_price_dollars": "0.7900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASSCASTLE5-6",
+     "yes_sub_title": "Stephon Castle: 6+",
+     "yes_ask_dollars": "0.5100",
+     "no_ask_dollars": "0.5000",
+     "last_price_dollars": "0.5000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASSCASTLE5-8",
+     "yes_sub_title": "Stephon Castle: 8+",
+     "yes_ask_dollars": "0.2300",
+     "no_ask_dollars": "0.7800",
+     "last_price_dollars": "0.2300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASJCHAMPAGNIE30-2",
+     "yes_sub_title": "Julian Champagnie: 2+",
+     "yes_ask_dollars": "0.9500",
+     "no_ask_dollars": "0.0600",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASJCHAMPAGNIE30-4",
+     "yes_sub_title": "Julian Champagnie: 4+",
+     "yes_ask_dollars": "0.7400",
+     "no_ask_dollars": "0.2700",
+     "last_price_dollars": "0.7400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASJCHAMPAGNIE30-6",
+     "yes_sub_title": "Julian Champagnie: 6+",
+     "yes_ask_dollars": "0.4300",
+     "no_ask_dollars": "0.5800",
+     "last_price_dollars": "0.4300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASJCHAMPAGNIE30-8",
+     "yes_sub_title": "Julian Champagnie: 8+",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8300",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDVASSELL24-2",
+     "yes_sub_title": "Devin Vassell: 2+",
+     "yes_ask_dollars": "0.9000",
+     "no_ask_dollars": "0.1100",
+     "last_price_dollars": "0.9000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDVASSELL24-4",
+     "yes_sub_title": "Devin Vassell: 4+",
+     "yes_ask_dollars": "0.5800",
+     "no_ask_dollars": "0.4300",
+     "last_price_dollars": "0.5800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDVASSELL24-6",
+     "yes_sub_title": "Devin Vassell: 6+",
+     "yes_ask_dollars": "0.2600",
+     "no_ask_dollars": "0.7500",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDVASSELL24-8",
+     "yes_sub_title": "Devin Vassell: 8+",
+     "yes_ask_dollars": "0.0800",
+     "no_ask_dollars": "0.9300",
+     "last_price_dollars": "0.0800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-8",
+     "yes_sub_title": "Victor Wembanyama: 8+",
+     "yes_ask_dollars": "0.9200",
+     "no_ask_dollars": "0.1000",
+     "last_price_dollars": "0.9200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-10",
+     "yes_sub_title": "Victor Wembanyama: 10+",
+     "yes_ask_dollars": "0.8200",
+     "no_ask_dollars": "0.1900",
+     "last_price_dollars": "0.8200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-12",
+     "yes_sub_title": "Victor Wembanyama: 12+",
+     "yes_ask_dollars": "0.6500",
+     "no_ask_dollars": "0.3600",
+     "last_price_dollars": "0.6500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-14",
+     "yes_sub_title": "Victor Wembanyama: 14+",
+     "yes_ask_dollars": "0.4500",
+     "no_ask_dollars": "0.5600",
+     "last_price_dollars": "0.4500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-16",
+     "yes_sub_title": "Victor Wembanyama: 16+",
+     "yes_ask_dollars": "0.2500",
+     "no_ask_dollars": "0.7600",
+     "last_price_dollars": "0.2600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASVWEMBANYAMA1-18",
+     "yes_sub_title": "Victor Wembanyama: 18+",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASTHARRIS23-2",
+     "yes_sub_title": "Tobias Harris: 2+",
+     "yes_ask_dollars": "0.8400",
+     "no_ask_dollars": "0.1700",
+     "last_price_dollars": "0.8200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASTHARRIS23-4",
+     "yes_sub_title": "Tobias Harris: 4+",
+     "yes_ask_dollars": "0.4900",
+     "no_ask_dollars": "0.5200",
+     "last_price_dollars": "0.4900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASTHARRIS23-6",
+     "yes_sub_title": "Tobias Harris: 6+",
+     "yes_ask_dollars": "0.2200",
+     "no_ask_dollars": "0.7900",
+     "last_price_dollars": "0.2100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASTHARRIS23-8",
+     "yes_sub_title": "Tobias Harris: 8+",
+     "yes_ask_dollars": "0.0800",
+     "no_ask_dollars": "0.9300",
+     "last_price_dollars": "0.0600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDHARPER2-2",
+     "yes_sub_title": "Dylan Harper: 2+",
+     "yes_ask_dollars": "0.9200",
+     "no_ask_dollars": "0.0900",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDHARPER2-4",
+     "yes_sub_title": "Dylan Harper: 4+",
+     "yes_ask_dollars": "0.6700",
+     "no_ask_dollars": "0.3400",
+     "last_price_dollars": "0.6700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDHARPER2-6",
+     "yes_sub_title": "Dylan Harper: 6+",
+     "yes_ask_dollars": "0.3400",
+     "no_ask_dollars": "0.6700",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-SASDHARPER2-8",
+     "yes_sub_title": "Dylan Harper: 8+",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLESMERRILL5-2",
+     "yes_sub_title": "Sam Merrill: 2+",
+     "yes_ask_dollars": "0.6800",
+     "no_ask_dollars": "0.3300",
+     "last_price_dollars": "0.6500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLESMERRILL5-4",
+     "yes_sub_title": "Sam Merrill: 4+",
+     "yes_ask_dollars": "0.2500",
+     "no_ask_dollars": "0.7600",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLESMERRILL5-6",
+     "yes_sub_title": "Sam Merrill: 6+",
+     "yes_ask_dollars": "0.0600",
+     "no_ask_dollars": "0.9500",
+     "last_price_dollars": "0.0600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJALLEN31-4",
+     "yes_sub_title": "Jarrett Allen: 4+",
+     "yes_ask_dollars": "0.9400",
+     "no_ask_dollars": "0.0700",
+     "last_price_dollars": "0.9200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJALLEN31-6",
+     "yes_sub_title": "Jarrett Allen: 6+",
+     "yes_ask_dollars": "0.7900",
+     "no_ask_dollars": "0.2200",
+     "last_price_dollars": "0.7800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJALLEN31-8",
+     "yes_sub_title": "Jarrett Allen: 8+",
+     "yes_ask_dollars": "0.5700",
+     "no_ask_dollars": "0.4400",
+     "last_price_dollars": "0.5700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJALLEN31-10",
+     "yes_sub_title": "Jarrett Allen: 10+",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJALLEN31-12",
+     "yes_sub_title": "Jarrett Allen: 12+",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8300",
+     "last_price_dollars": "0.1800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEDMITCHELL45-2",
+     "yes_sub_title": "Donovan Mitchell: 2+",
+     "yes_ask_dollars": "0.9200",
+     "no_ask_dollars": "0.0900",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEDMITCHELL45-4",
+     "yes_sub_title": "Donovan Mitchell: 4+",
+     "yes_ask_dollars": "0.6700",
+     "no_ask_dollars": "0.3400",
+     "last_price_dollars": "0.6700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEDMITCHELL45-6",
+     "yes_sub_title": "Donovan Mitchell: 6+",
+     "yes_ask_dollars": "0.3300",
+     "no_ask_dollars": "0.6800",
+     "last_price_dollars": "0.3300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEDMITCHELL45-8",
+     "yes_sub_title": "Donovan Mitchell: 8+",
+     "yes_ask_dollars": "0.1100",
+     "no_ask_dollars": "0.9000",
+     "last_price_dollars": "0.1100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEPWATSON8-2",
+     "yes_sub_title": "Peyton Watson: 2+",
+     "yes_ask_dollars": "0.9100",
+     "no_ask_dollars": "0.1000",
+     "last_price_dollars": "0.8900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEPWATSON8-4",
+     "yes_sub_title": "Peyton Watson: 4+",
+     "yes_ask_dollars": "0.6200",
+     "no_ask_dollars": "0.3900",
+     "last_price_dollars": "0.6000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEPWATSON8-6",
+     "yes_sub_title": "Peyton Watson: 6+",
+     "yes_ask_dollars": "0.3100",
+     "no_ask_dollars": "0.7000",
+     "last_price_dollars": "0.3000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEPWATSON8-8",
+     "yes_sub_title": "Peyton Watson: 8+",
+     "yes_ask_dollars": "0.1200",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJHARDEN1-2",
+     "yes_sub_title": "James Harden: 2+",
+     "yes_ask_dollars": "0.9300",
+     "no_ask_dollars": "0.0800",
+     "last_price_dollars": "0.9300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJHARDEN1-4",
+     "yes_sub_title": "James Harden: 4+",
+     "yes_ask_dollars": "0.6800",
+     "no_ask_dollars": "0.3300",
+     "last_price_dollars": "0.7000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJHARDEN1-6",
+     "yes_sub_title": "James Harden: 6+",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEJHARDEN1-8",
+     "yes_sub_title": "James Harden: 8+",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEEMOBLEY4-4",
+     "yes_sub_title": "Evan Mobley: 4+",
+     "yes_ask_dollars": "0.9300",
+     "no_ask_dollars": "0.0800",
+     "last_price_dollars": "0.9300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEEMOBLEY4-6",
+     "yes_sub_title": "Evan Mobley: 6+",
+     "yes_ask_dollars": "0.7800",
+     "no_ask_dollars": "0.2300",
+     "last_price_dollars": "0.7800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEEMOBLEY4-8",
+     "yes_sub_title": "Evan Mobley: 8+",
+     "yes_ask_dollars": "0.5400",
+     "no_ask_dollars": "0.4700",
+     "last_price_dollars": "0.5400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEEMOBLEY4-10",
+     "yes_sub_title": "Evan Mobley: 10+",
+     "yes_ask_dollars": "0.3100",
+     "no_ask_dollars": "0.7000",
+     "last_price_dollars": "0.2900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAREB-26DEC15SASCLE-CLEEMOBLEY4-12",
+     "yes_sub_title": "Evan Mobley: 12+",
+     "yes_ask_dollars": "0.1500",
+     "no_ask_dollars": "0.8600",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  },
+  "assists": {
+   "event_ticker": "KXNBAAST-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland: Assists",
+   "markets": [
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASSCASTLE5-4",
+     "yes_sub_title": "Stephon Castle: 4+",
+     "yes_ask_dollars": "0.9200",
+     "no_ask_dollars": "0.0900",
+     "last_price_dollars": "0.9200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASSCASTLE5-6",
+     "yes_sub_title": "Stephon Castle: 6+",
+     "yes_ask_dollars": "0.7500",
+     "no_ask_dollars": "0.2600",
+     "last_price_dollars": "0.7500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASSCASTLE5-8",
+     "yes_sub_title": "Stephon Castle: 8+",
+     "yes_ask_dollars": "0.5000",
+     "no_ask_dollars": "0.5100",
+     "last_price_dollars": "0.5000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASSCASTLE5-10",
+     "yes_sub_title": "Stephon Castle: 10+",
+     "yes_ask_dollars": "0.2600",
+     "no_ask_dollars": "0.7500",
+     "last_price_dollars": "0.2600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASSCASTLE5-12",
+     "yes_sub_title": "Stephon Castle: 12+",
+     "yes_ask_dollars": "0.1100",
+     "no_ask_dollars": "0.9000",
+     "last_price_dollars": "0.1000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASJCHAMPAGNIE30-2",
+     "yes_sub_title": "Julian Champagnie: 2+",
+     "yes_ask_dollars": "0.5600",
+     "no_ask_dollars": "0.4600",
+     "last_price_dollars": "0.5500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASJCHAMPAGNIE30-4",
+     "yes_sub_title": "Julian Champagnie: 4+",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASJCHAMPAGNIE30-6",
+     "yes_sub_title": "Julian Champagnie: 6+",
+     "yes_ask_dollars": "0.0200",
+     "no_ask_dollars": "0.9900",
+     "last_price_dollars": "0.0200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDVASSELL24-2",
+     "yes_sub_title": "Devin Vassell: 2+",
+     "yes_ask_dollars": "0.8100",
+     "no_ask_dollars": "0.2000",
+     "last_price_dollars": "0.8000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDVASSELL24-4",
+     "yes_sub_title": "Devin Vassell: 4+",
+     "yes_ask_dollars": "0.4200",
+     "no_ask_dollars": "0.5900",
+     "last_price_dollars": "0.3800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDVASSELL24-6",
+     "yes_sub_title": "Devin Vassell: 6+",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.1300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDVASSELL24-8",
+     "yes_sub_title": "Devin Vassell: 8+",
+     "yes_ask_dollars": "0.0400",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASVWEMBANYAMA1-2",
+     "yes_sub_title": "Victor Wembanyama: 2+",
+     "yes_ask_dollars": "0.8400",
+     "no_ask_dollars": "0.1700",
+     "last_price_dollars": "0.8300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASVWEMBANYAMA1-4",
+     "yes_sub_title": "Victor Wembanyama: 4+",
+     "yes_ask_dollars": "0.4600",
+     "no_ask_dollars": "0.5500",
+     "last_price_dollars": "0.4600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASVWEMBANYAMA1-6",
+     "yes_sub_title": "Victor Wembanyama: 6+",
+     "yes_ask_dollars": "0.1700",
+     "no_ask_dollars": "0.8500",
+     "last_price_dollars": "0.1700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASVWEMBANYAMA1-8",
+     "yes_sub_title": "Victor Wembanyama: 8+",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9600",
+     "last_price_dollars": "0.0500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDHARPER2-2",
+     "yes_sub_title": "Dylan Harper: 2+",
+     "yes_ask_dollars": "0.9400",
+     "no_ask_dollars": "0.0700",
+     "last_price_dollars": "0.9300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDHARPER2-4",
+     "yes_sub_title": "Dylan Harper: 4+",
+     "yes_ask_dollars": "0.6900",
+     "no_ask_dollars": "0.3200",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDHARPER2-6",
+     "yes_sub_title": "Dylan Harper: 6+",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-SASDHARPER2-8",
+     "yes_sub_title": "Dylan Harper: 8+",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLESMERRILL5-2",
+     "yes_sub_title": "Sam Merrill: 2+",
+     "yes_ask_dollars": "0.5500",
+     "no_ask_dollars": "0.4600",
+     "last_price_dollars": "0.5500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLESMERRILL5-4",
+     "yes_sub_title": "Sam Merrill: 4+",
+     "yes_ask_dollars": "0.1500",
+     "no_ask_dollars": "0.8600",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLESMERRILL5-6",
+     "yes_sub_title": "Sam Merrill: 6+",
+     "yes_ask_dollars": "0.0300",
+     "no_ask_dollars": "0.9800",
+     "last_price_dollars": "0.0200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJALLEN31-2",
+     "yes_sub_title": "Jarrett Allen: 2+",
+     "yes_ask_dollars": "0.5100",
+     "no_ask_dollars": "0.5000",
+     "last_price_dollars": "0.5000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJALLEN31-4",
+     "yes_sub_title": "Jarrett Allen: 4+",
+     "yes_ask_dollars": "0.1200",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJALLEN31-6",
+     "yes_sub_title": "Jarrett Allen: 6+",
+     "yes_ask_dollars": "0.0200",
+     "no_ask_dollars": "0.9900",
+     "last_price_dollars": "0.0100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEDMITCHELL45-2",
+     "yes_sub_title": "Donovan Mitchell: 2+",
+     "yes_ask_dollars": "0.9400",
+     "no_ask_dollars": "0.0700",
+     "last_price_dollars": "0.9300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEDMITCHELL45-4",
+     "yes_sub_title": "Donovan Mitchell: 4+",
+     "yes_ask_dollars": "0.7000",
+     "no_ask_dollars": "0.3100",
+     "last_price_dollars": "0.7000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEDMITCHELL45-6",
+     "yes_sub_title": "Donovan Mitchell: 6+",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEDMITCHELL45-8",
+     "yes_sub_title": "Donovan Mitchell: 8+",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEPWATSON8-2",
+     "yes_sub_title": "Peyton Watson: 2+",
+     "yes_ask_dollars": "0.6100",
+     "no_ask_dollars": "0.4000",
+     "last_price_dollars": "0.6200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEPWATSON8-4",
+     "yes_sub_title": "Peyton Watson: 4+",
+     "yes_ask_dollars": "0.1700",
+     "no_ask_dollars": "0.8400",
+     "last_price_dollars": "0.1800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEPWATSON8-6",
+     "yes_sub_title": "Peyton Watson: 6+",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9600",
+     "last_price_dollars": "0.0500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJHARDEN1-2",
+     "yes_sub_title": "James Harden: 2+",
+     "yes_ask_dollars": "0.9800",
+     "no_ask_dollars": "0.0300",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJHARDEN1-4",
+     "yes_sub_title": "James Harden: 4+",
+     "yes_ask_dollars": "0.8500",
+     "no_ask_dollars": "0.1600",
+     "last_price_dollars": "0.8500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJHARDEN1-6",
+     "yes_sub_title": "James Harden: 6+",
+     "yes_ask_dollars": "0.5900",
+     "no_ask_dollars": "0.4200",
+     "last_price_dollars": "0.5900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJHARDEN1-8",
+     "yes_sub_title": "James Harden: 8+",
+     "yes_ask_dollars": "0.3100",
+     "no_ask_dollars": "0.7000",
+     "last_price_dollars": "0.3100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEJHARDEN1-10",
+     "yes_sub_title": "James Harden: 10+",
+     "yes_ask_dollars": "0.1200",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEEMOBLEY4-2",
+     "yes_sub_title": "Evan Mobley: 2+",
+     "yes_ask_dollars": "0.8200",
+     "no_ask_dollars": "0.1900",
+     "last_price_dollars": "0.8300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEEMOBLEY4-4",
+     "yes_sub_title": "Evan Mobley: 4+",
+     "yes_ask_dollars": "0.4100",
+     "no_ask_dollars": "0.6000",
+     "last_price_dollars": "0.4000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEEMOBLEY4-6",
+     "yes_sub_title": "Evan Mobley: 6+",
+     "yes_ask_dollars": "0.1200",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBAAST-26DEC15SASCLE-CLEEMOBLEY4-8",
+     "yes_sub_title": "Evan Mobley: 8+",
+     "yes_ask_dollars": "0.0300",
+     "no_ask_dollars": "0.9800",
+     "last_price_dollars": "0.0400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  },
+  "threes": {
+   "event_ticker": "KXNBA3PT-26DEC15SASCLE",
+   "title": "San Antonio vs Cleveland: Threes",
+   "markets": [
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-1",
+     "yes_sub_title": "Stephon Castle: 1+",
+     "yes_ask_dollars": "0.8500",
+     "no_ask_dollars": "0.1700",
+     "last_price_dollars": "0.8400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-2",
+     "yes_sub_title": "Stephon Castle: 2+",
+     "yes_ask_dollars": "0.6300",
+     "no_ask_dollars": "0.3800",
+     "last_price_dollars": "0.6300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-3",
+     "yes_sub_title": "Stephon Castle: 3+",
+     "yes_ask_dollars": "0.3600",
+     "no_ask_dollars": "0.6500",
+     "last_price_dollars": "0.3600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-4",
+     "yes_sub_title": "Stephon Castle: 4+",
+     "yes_ask_dollars": "0.1800",
+     "no_ask_dollars": "0.8300",
+     "last_price_dollars": "0.1800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASSCASTLE5-5",
+     "yes_sub_title": "Stephon Castle: 5+",
+     "yes_ask_dollars": "0.0800",
+     "no_ask_dollars": "0.9300",
+     "last_price_dollars": "0.0800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-1",
+     "yes_sub_title": "Julian Champagnie: 1+",
+     "yes_ask_dollars": "0.8900",
+     "no_ask_dollars": "0.1200",
+     "last_price_dollars": "0.8900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-2",
+     "yes_sub_title": "Julian Champagnie: 2+",
+     "yes_ask_dollars": "0.7300",
+     "no_ask_dollars": "0.2800",
+     "last_price_dollars": "0.7100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-3",
+     "yes_sub_title": "Julian Champagnie: 3+",
+     "yes_ask_dollars": "0.5000",
+     "no_ask_dollars": "0.5100",
+     "last_price_dollars": "0.5000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-4",
+     "yes_sub_title": "Julian Champagnie: 4+",
+     "yes_ask_dollars": "0.2800",
+     "no_ask_dollars": "0.7300",
+     "last_price_dollars": "0.2700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASJCHAMPAGNIE30-5",
+     "yes_sub_title": "Julian Champagnie: 5+",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.1300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-1",
+     "yes_sub_title": "Devin Vassell: 1+",
+     "yes_ask_dollars": "0.8800",
+     "no_ask_dollars": "0.1400",
+     "last_price_dollars": "0.8700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-2",
+     "yes_sub_title": "Devin Vassell: 2+",
+     "yes_ask_dollars": "0.6400",
+     "no_ask_dollars": "0.3700",
+     "last_price_dollars": "0.6400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-3",
+     "yes_sub_title": "Devin Vassell: 3+",
+     "yes_ask_dollars": "0.4000",
+     "no_ask_dollars": "0.6100",
+     "last_price_dollars": "0.4000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-4",
+     "yes_sub_title": "Devin Vassell: 4+",
+     "yes_ask_dollars": "0.2200",
+     "no_ask_dollars": "0.8000",
+     "last_price_dollars": "0.2100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDVASSELL24-5",
+     "yes_sub_title": "Devin Vassell: 5+",
+     "yes_ask_dollars": "0.0900",
+     "no_ask_dollars": "0.9200",
+     "last_price_dollars": "0.0900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-1",
+     "yes_sub_title": "Victor Wembanyama: 1+",
+     "yes_ask_dollars": "0.8800",
+     "no_ask_dollars": "0.1300",
+     "last_price_dollars": "0.8800",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-2",
+     "yes_sub_title": "Victor Wembanyama: 2+",
+     "yes_ask_dollars": "0.6700",
+     "no_ask_dollars": "0.3400",
+     "last_price_dollars": "0.6700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-3",
+     "yes_sub_title": "Victor Wembanyama: 3+",
+     "yes_ask_dollars": "0.4200",
+     "no_ask_dollars": "0.5900",
+     "last_price_dollars": "0.4100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-4",
+     "yes_sub_title": "Victor Wembanyama: 4+",
+     "yes_ask_dollars": "0.2200",
+     "no_ask_dollars": "0.7900",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASVWEMBANYAMA1-5",
+     "yes_sub_title": "Victor Wembanyama: 5+",
+     "yes_ask_dollars": "0.1000",
+     "no_ask_dollars": "0.9100",
+     "last_price_dollars": "0.1000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-1",
+     "yes_sub_title": "Tobias Harris: 1+",
+     "yes_ask_dollars": "0.5900",
+     "no_ask_dollars": "0.4200",
+     "last_price_dollars": "0.5900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-2",
+     "yes_sub_title": "Tobias Harris: 2+",
+     "yes_ask_dollars": "0.2500",
+     "no_ask_dollars": "0.7600",
+     "last_price_dollars": "0.2100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-3",
+     "yes_sub_title": "Tobias Harris: 3+",
+     "yes_ask_dollars": "0.0900",
+     "no_ask_dollars": "0.9200",
+     "last_price_dollars": "0.0900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASTHARRIS23-4",
+     "yes_sub_title": "Tobias Harris: 4+",
+     "yes_ask_dollars": "0.0400",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDHARPER2-1",
+     "yes_sub_title": "Dylan Harper: 1+",
+     "yes_ask_dollars": "0.6700",
+     "no_ask_dollars": "0.3400",
+     "last_price_dollars": "0.6700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDHARPER2-2",
+     "yes_sub_title": "Dylan Harper: 2+",
+     "yes_ask_dollars": "0.3400",
+     "no_ask_dollars": "0.6700",
+     "last_price_dollars": "0.3200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDHARPER2-3",
+     "yes_sub_title": "Dylan Harper: 3+",
+     "yes_ask_dollars": "0.1400",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.1500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDHARPER2-4",
+     "yes_sub_title": "Dylan Harper: 4+",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9600",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-SASDHARPER2-5",
+     "yes_sub_title": "Dylan Harper: 5+",
+     "yes_ask_dollars": "0.0200",
+     "no_ask_dollars": "0.9900",
+     "last_price_dollars": "0.0200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-1",
+     "yes_sub_title": "Sam Merrill: 1+",
+     "yes_ask_dollars": "0.8000",
+     "no_ask_dollars": "0.2100",
+     "last_price_dollars": "0.8100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-2",
+     "yes_sub_title": "Sam Merrill: 2+",
+     "yes_ask_dollars": "0.5300",
+     "no_ask_dollars": "0.4800",
+     "last_price_dollars": "0.5000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-3",
+     "yes_sub_title": "Sam Merrill: 3+",
+     "yes_ask_dollars": "0.2800",
+     "no_ask_dollars": "0.7300",
+     "last_price_dollars": "0.2700",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-4",
+     "yes_sub_title": "Sam Merrill: 4+",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8900",
+     "last_price_dollars": "0.1400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLESMERRILL5-5",
+     "yes_sub_title": "Sam Merrill: 5+",
+     "yes_ask_dollars": "0.0500",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0400",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-1",
+     "yes_sub_title": "Donovan Mitchell: 1+",
+     "yes_ask_dollars": "0.9000",
+     "no_ask_dollars": "0.1100",
+     "last_price_dollars": "0.8900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-2",
+     "yes_sub_title": "Donovan Mitchell: 2+",
+     "yes_ask_dollars": "0.7100",
+     "no_ask_dollars": "0.3000",
+     "last_price_dollars": "0.7100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-3",
+     "yes_sub_title": "Donovan Mitchell: 3+",
+     "yes_ask_dollars": "0.4700",
+     "no_ask_dollars": "0.5500",
+     "last_price_dollars": "0.4500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-4",
+     "yes_sub_title": "Donovan Mitchell: 4+",
+     "yes_ask_dollars": "0.2600",
+     "no_ask_dollars": "0.7500",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEDMITCHELL45-5",
+     "yes_sub_title": "Donovan Mitchell: 5+",
+     "yes_ask_dollars": "0.1300",
+     "no_ask_dollars": "0.8800",
+     "last_price_dollars": "0.1200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-1",
+     "yes_sub_title": "Peyton Watson: 1+",
+     "yes_ask_dollars": "0.7400",
+     "no_ask_dollars": "0.2700",
+     "last_price_dollars": "0.7300",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-2",
+     "yes_sub_title": "Peyton Watson: 2+",
+     "yes_ask_dollars": "0.4200",
+     "no_ask_dollars": "0.5900",
+     "last_price_dollars": "0.4100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-3",
+     "yes_sub_title": "Peyton Watson: 3+",
+     "yes_ask_dollars": "0.2000",
+     "no_ask_dollars": "0.8100",
+     "last_price_dollars": "0.1900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-4",
+     "yes_sub_title": "Peyton Watson: 4+",
+     "yes_ask_dollars": "0.0800",
+     "no_ask_dollars": "0.9300",
+     "last_price_dollars": "0.0900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEPWATSON8-5",
+     "yes_sub_title": "Peyton Watson: 5+",
+     "yes_ask_dollars": "0.0400",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-1",
+     "yes_sub_title": "James Harden: 1+",
+     "yes_ask_dollars": "0.9000",
+     "no_ask_dollars": "0.1300",
+     "last_price_dollars": "0.8900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-2",
+     "yes_sub_title": "James Harden: 2+",
+     "yes_ask_dollars": "0.7000",
+     "no_ask_dollars": "0.3100",
+     "last_price_dollars": "0.7100",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-3",
+     "yes_sub_title": "James Harden: 3+",
+     "yes_ask_dollars": "0.4600",
+     "no_ask_dollars": "0.5500",
+     "last_price_dollars": "0.4600",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-4",
+     "yes_sub_title": "James Harden: 4+",
+     "yes_ask_dollars": "0.2500",
+     "no_ask_dollars": "0.7600",
+     "last_price_dollars": "0.2500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEJHARDEN1-5",
+     "yes_sub_title": "James Harden: 5+",
+     "yes_ask_dollars": "0.1200",
+     "no_ask_dollars": "0.9000",
+     "last_price_dollars": "0.1200",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEEMOBLEY4-1",
+     "yes_sub_title": "Evan Mobley: 1+",
+     "yes_ask_dollars": "0.6900",
+     "no_ask_dollars": "0.3200",
+     "last_price_dollars": "0.6900",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEEMOBLEY4-2",
+     "yes_sub_title": "Evan Mobley: 2+",
+     "yes_ask_dollars": "0.3500",
+     "no_ask_dollars": "0.6600",
+     "last_price_dollars": "0.3500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEEMOBLEY4-3",
+     "yes_sub_title": "Evan Mobley: 3+",
+     "yes_ask_dollars": "0.1500",
+     "no_ask_dollars": "0.8700",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEEMOBLEY4-4",
+     "yes_sub_title": "Evan Mobley: 4+",
+     "yes_ask_dollars": "0.0600",
+     "no_ask_dollars": "0.9700",
+     "last_price_dollars": "0.0500",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    },
+    {
+     "ticker": "KXNBA3PT-26DEC15SASCLE-CLEEMOBLEY4-5",
+     "yes_sub_title": "Evan Mobley: 5+",
+     "yes_ask_dollars": "0.0200",
+     "no_ask_dollars": "0.9900",
+     "last_price_dollars": "0.0000",
+     "previous_price_dollars": "0.0000",
+     "close_time": "2026-12-18T01:00:00Z",
+     "status": "active",
+     "result": ""
+    }
+   ]
+  }
+ },
+ "players": [
+  {
+   "name": "David Jones Garcia",
+   "team": "SAS",
+   "position": "SF",
+   "jersey": "25",
+   "gamesPlayed": 7,
+   "season": {
+    "points": 0.9,
+    "rebounds": 0.43,
+    "assists": 0,
+    "threes": 0,
+    "minutes": 3
+   }
+  },
+  {
+   "name": "Ja'Kobi Gillespie",
+   "team": "SAS",
+   "position": "PG",
+   "jersey": "17",
+   "gamesPlayed": 6,
+   "season": {
+    "points": 4.2,
+    "rebounds": 0.67,
+    "assists": 1,
+    "threes": 1.17,
+    "minutes": 8.8
+   }
+  },
+  {
+   "name": "Keldon Johnson",
+   "team": "SAS",
+   "position": "SF",
+   "jersey": "3",
+   "gamesPlayed": 25,
+   "season": {
+    "points": 8.3,
+    "rebounds": 5.16,
+    "assists": 2.2,
+    "threes": 0.44,
+    "minutes": 23.3
+   }
+  },
+  {
+   "name": "Tarris Reed Jr.",
+   "team": "SAS",
+   "position": "C",
+   "jersey": "10",
+   "gamesPlayed": 15,
+   "season": {
+    "points": 1.7,
+    "rebounds": 3.2,
+    "assists": 0.3,
+    "threes": 0,
+    "minutes": 6.9
+   }
+  },
+  {
+   "name": "Tobias Harris",
+   "team": "SAS",
+   "position": "PF",
+   "jersey": "23",
+   "gamesPlayed": 1,
+   "season": {
+    "points": 6,
+    "rebounds": 4,
+    "assists": 1,
+    "threes": 1,
+    "minutes": 15
+   }
+  },
+  {
+   "name": "Carter Bryant",
+   "team": "SAS",
+   "position": "PF",
+   "jersey": "11",
+   "gamesPlayed": 25,
+   "season": {
+    "points": 3.9,
+    "rebounds": 2.2,
+    "assists": 0.8,
+    "threes": 0.96,
+    "minutes": 14.1
+   }
+  },
+  {
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "position": "C",
+   "jersey": "1",
+   "gamesPlayed": 24,
+   "season": {
+    "points": 32.2,
+    "rebounds": 12.38,
+    "assists": 3.3,
+    "threes": 2.21,
+    "minutes": 31.7
+   }
+  },
+  {
+   "name": "Maliq Brown",
+   "team": "SAS",
+   "position": "PF",
+   "jersey": "15",
+   "gamesPlayed": 2,
+   "season": {
+    "points": 0,
+    "rebounds": 0,
+    "assists": 0.5,
+    "threes": 0,
+    "minutes": 1
+   }
+  },
+  {
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "position": "SG",
+   "jersey": "2",
+   "gamesPlayed": 20,
+   "season": {
+    "points": 18.9,
+    "rebounds": 4.9,
+    "assists": 4.3,
+    "threes": 1.1,
+    "minutes": 30
+   }
+  },
+  {
+   "name": "Jordan McLaughlin",
+   "team": "SAS",
+   "position": "PG",
+   "jersey": "0",
+   "gamesPlayed": 18,
+   "season": {
+    "points": 2.8,
+    "rebounds": 1.56,
+    "assists": 1.4,
+    "threes": 0.28,
+    "minutes": 10.8
+   }
+  },
+  {
+   "name": "Harrison Barnes",
+   "team": "SAS",
+   "position": "PF",
+   "jersey": "40",
+   "gamesPlayed": 23,
+   "season": {
+    "points": 4.8,
+    "rebounds": 1.26,
+    "assists": 0.9,
+    "threes": 0.87,
+    "minutes": 14.1
+   }
+  },
+  {
+   "name": "De'Aaron Fox",
+   "team": "SAS",
+   "position": "PG",
+   "jersey": "4",
+   "gamesPlayed": 22,
+   "season": {
+    "points": 12.7,
+    "rebounds": 4.05,
+    "assists": 5.8,
+    "threes": 0.86,
+    "minutes": 29.6
+   }
+  },
+  {
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "position": "PG",
+   "jersey": "5",
+   "gamesPlayed": 25,
+   "season": {
+    "points": 17.6,
+    "rebounds": 5.56,
+    "assists": 6.4,
+    "threes": 2.44,
+    "minutes": 31.3
+   }
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "SAS",
+   "position": "PF",
+   "jersey": "22",
+   "gamesPlayed": 0,
+   "season": {
+    "points": 0,
+    "rebounds": 0,
+    "assists": 0,
+    "threes": 0,
+    "minutes": 0
+   }
+  },
+  {
+   "name": "Julian Champagnie",
+   "team": "SAS",
+   "position": "SF",
+   "jersey": "30",
+   "gamesPlayed": 26,
+   "season": {
+    "points": 10.5,
+    "rebounds": 4.54,
+    "assists": 1.6,
+    "threes": 2.62,
+    "minutes": 27.8
+   }
+  },
+  {
+   "name": "Devin Vassell",
+   "team": "SAS",
+   "position": "SG",
+   "jersey": "24",
+   "gamesPlayed": 24,
+   "season": {
+    "points": 11.9,
+    "rebounds": 3.83,
+    "assists": 3,
+    "threes": 1.83,
+    "minutes": 31.3
+   }
+  },
+  {
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "position": "C",
+   "jersey": "7",
+   "gamesPlayed": 25,
+   "season": {
+    "points": 3.8,
+    "rebounds": 3.64,
+    "assists": 1.2,
+    "threes": 0,
+    "minutes": 14.9
+   }
+  },
+  {
+   "name": "Thomas Bryant",
+   "team": "CLE",
+   "position": "C",
+   "jersey": "3",
+   "gamesPlayed": 17,
+   "season": {
+    "points": 7.5,
+    "rebounds": 4.12,
+    "assists": 0.6,
+    "threes": 0.94,
+    "minutes": 14.6
+   }
+  },
+  {
+   "name": "Tyrese Proctor",
+   "team": "CLE",
+   "position": "PG",
+   "jersey": "24",
+   "gamesPlayed": 24,
+   "season": {
+    "points": 7.7,
+    "rebounds": 2.67,
+    "assists": 2.2,
+    "threes": 1.25,
+    "minutes": 19.8
+   }
+  },
+  {
+   "name": "Mario Hezonja",
+   "team": "CLE",
+   "position": "PF",
+   "jersey": "33",
+   "gamesPlayed": 23,
+   "season": {
+    "points": 7.8,
+    "rebounds": 5.13,
+    "assists": 1.6,
+    "threes": 1,
+    "minutes": 17.7
+   }
+  },
+  {
+   "name": "Nae'Qwan Tomlin",
+   "team": "CLE",
+   "position": "PF",
+   "jersey": "35",
+   "gamesPlayed": 0,
+   "season": {
+    "points": 0,
+    "rebounds": 0,
+    "assists": 0,
+    "threes": 0,
+    "minutes": 0
+   }
+  },
+  {
+   "name": "Sam Merrill",
+   "team": "CLE",
+   "position": "SG",
+   "jersey": "5",
+   "gamesPlayed": 19,
+   "season": {
+    "points": 7.9,
+    "rebounds": 2.74,
+    "assists": 2,
+    "threes": 1.58,
+    "minutes": 23.7
+   }
+  },
+  {
+   "name": "Craig Porter Jr.",
+   "team": "CLE",
+   "position": "PG",
+   "jersey": "9",
+   "gamesPlayed": 16,
+   "season": {
+    "points": 1.7,
+    "rebounds": 2.06,
+    "assists": 1.6,
+    "threes": 0.06,
+    "minutes": 10.3
+   }
+  },
+  {
+   "name": "Jaylon Tyson",
+   "team": "CLE",
+   "position": "SG",
+   "jersey": "20",
+   "gamesPlayed": 15,
+   "season": {
+    "points": 7.5,
+    "rebounds": 3.47,
+    "assists": 2.3,
+    "threes": 1.33,
+    "minutes": 24.6
+   }
+  },
+  {
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "position": "C",
+   "jersey": "31",
+   "gamesPlayed": 22,
+   "season": {
+    "points": 12.7,
+    "rebounds": 8.27,
+    "assists": 1.7,
+    "threes": 0.14,
+    "minutes": 27.9
+   }
+  },
+  {
+   "name": "James Harden",
+   "team": "CLE",
+   "position": "PG",
+   "jersey": "1",
+   "gamesPlayed": 23,
+   "season": {
+    "points": 18.7,
+    "rebounds": 4.61,
+    "assists": 6.3,
+    "threes": 2.83,
+    "minutes": 33.6
+   }
+  },
+  {
+   "name": "Peyton Watson",
+   "team": "CLE",
+   "position": "SF",
+   "jersey": "8",
+   "gamesPlayed": 21,
+   "season": {
+    "points": 11,
+    "rebounds": 4.43,
+    "assists": 2.3,
+    "threes": 1.24,
+    "minutes": 27.8
+   }
+  },
+  {
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "position": "SG",
+   "jersey": "45",
+   "gamesPlayed": 24,
+   "season": {
+    "points": 25.6,
+    "rebounds": 4.46,
+    "assists": 5.1,
+    "threes": 2.58,
+    "minutes": 33.8
+   }
+  },
+  {
+   "name": "Meleek Thomas",
+   "team": "CLE",
+   "position": "SG",
+   "jersey": "15",
+   "gamesPlayed": 20,
+   "season": {
+    "points": 12,
+    "rebounds": 2.6,
+    "assists": 1.8,
+    "threes": 2.2,
+    "minutes": 22.8
+   }
+  },
+  {
+   "name": "Evan Mobley",
+   "team": "CLE",
+   "position": "PF",
+   "jersey": "4",
+   "gamesPlayed": 14,
+   "season": {
+    "points": 16.4,
+    "rebounds": 7.43,
+    "assists": 3.4,
+    "threes": 1.71,
+    "minutes": 31.7
+   }
+  },
+  {
+   "name": "Khalifa Diop",
+   "team": "CLE",
+   "position": "C",
+   "jersey": "18",
+   "gamesPlayed": 2,
+   "season": {
+    "points": 0.5,
+    "rebounds": 0.5,
+    "assists": 0,
+    "threes": 0,
+    "minutes": 2
+   }
+  },
+  {
+   "name": "Ernest Udeh Jr.",
+   "team": "CLE",
+   "position": "C",
+   "jersey": "88",
+   "gamesPlayed": 1,
+   "season": {
+    "points": 0,
+    "rebounds": 1,
+    "assists": 0,
+    "threes": 0,
+    "minutes": 1
+   }
+  },
+  {
+   "name": "Norchad Omier",
+   "team": "CLE",
+   "position": "PF",
+   "jersey": "77",
+   "gamesPlayed": 9,
+   "season": {
+    "points": 3.7,
+    "rebounds": 5,
+    "assists": 1.3,
+    "threes": 0.22,
+    "minutes": 13.1
+   }
+  },
+  {
+   "name": "Riley Minix",
+   "team": "CLE",
+   "position": "SF",
+   "jersey": null,
+   "gamesPlayed": 4,
+   "season": {
+    "points": 3,
+    "rebounds": 2,
+    "assists": 0,
+    "threes": 0.5,
+    "minutes": 13.8
+   }
+  },
+  {
+   "name": "Tristan Enaruna",
+   "team": "CLE",
+   "position": "SF",
+   "jersey": null,
+   "gamesPlayed": 3,
+   "season": {
+    "points": 2.3,
+    "rebounds": 1.67,
+    "assists": 0.3,
+    "threes": 0,
+    "minutes": 10
+   }
+  },
+  {
+   "name": "Zack Austin",
+   "team": "CLE",
+   "position": "SG",
+   "jersey": "55",
+   "gamesPlayed": 4,
+   "season": {
+    "points": 2.8,
+    "rebounds": 0,
+    "assists": 0.3,
+    "threes": 0.5,
+    "minutes": 5.3
+   }
+  }
+ ],
+ "propColors": {
+  "CLEEMOBLEY4": "#FF6A00",
+  "CLEDMITCHELL45": "#00B5D9",
+  "SASJCHAMPAGNIE30": "#FFD600",
+  "SASSCASTLE5": "#FF6A00",
+  "SASVWEMBANYAMA1": "#AA00FF",
+  "CLEPWATSON8": "#265CFF",
+  "SASTHARRIS23": "#265CFF",
+  "SASDHARPER2": "#AA00FF",
+  "CLEJHARDEN1": "#FFD600",
+  "SASDVASSELL24": "#00B5D9",
+  "CLESMERRILL5": "#265CFF",
+  "CLEJALLEN31": "#00B5D9"
+ }
+}

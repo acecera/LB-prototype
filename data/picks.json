@@ -1,0 +1,56 @@
+[
+  {
+    "id": "p1",
+    "marketId": "KALSHI:KXNBAPTS-26DEC15SASCLE-SASVWEMBANYAMA1-30",
+    "side": "YES",
+    "pickedAt": 0.62,
+    "reason": "Sample reason: Cleveland has no one who can guard him inside. 30 feels like the floor tonight.",
+    "trader": { "name": "Marco Ruiz", "handle": "marcoruiz", "city": "San Antonio" },
+    "likes": 41
+  },
+  {
+    "id": "p2",
+    "marketId": "KALSHI:KXNEXTSPEAKER-31-HJEF",
+    "side": "YES",
+    "pickedAt": 0.99,
+    "reason": "Sample reason: the caucus has already lined up behind him. This one is about the timing, not the name.",
+    "trader": { "name": "Dana Whitfield", "handle": "danaw", "city": "Washington" },
+    "likes": 128
+  },
+  {
+    "id": "p3",
+    "marketId": "KALSHI:KXNBASPREAD-26DEC15SASCLE-SAS6",
+    "side": "NO",
+    "pickedAt": 0.5,
+    "reason": "Sample reason: Spurs win, but by less than six. Mitchell keeps it close.",
+    "trader": { "name": "Jay Okafor", "handle": "jayo", "city": "Cleveland" },
+    "likes": 17
+  },
+  {
+    "id": "p4",
+    "marketId": "POLYMARKET_US:tec-mls-winner-2026-11-07-vwh",
+    "side": "YES",
+    "pickedAt": 0.7,
+    "reason": "Sample reason: best defense in the league and home field. Still value at this price.",
+    "trader": { "name": "Priya Shah", "handle": "priyas", "city": "Vancouver" },
+    "likes": 23
+  },
+  {
+    "id": "p5",
+    "marketId": "KALSHI:KXNBATOTAL-26DEC15SASCLE-224",
+    "side": "YES",
+    "pickedAt": 0.47,
+    "reason": "Sample reason: both teams play fast and neither guards the perimeter. Taking the over.",
+    "trader": { "name": "Sam Lee", "handle": "samlee", "city": "Chicago" },
+    "likes": 9
+  },
+  {
+    "id": "p6",
+    "marketId": "KALSHI:KXPNP-32-29JAN01",
+    "side": "NO",
+    "pickedAt": 0.46,
+    "reason": "Sample reason: fifty years of nothing. I'm not paying 55 cents for a proof by 2029.",
+    "trader": { "name": "Ana Costa", "handle": "anacosta", "city": "Boston" },
+    "likes": 64
+  }
+]
