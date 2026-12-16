@@ -16,11 +16,11 @@ export interface CatalogEntry {
 
 const kalshiEvents = [...kalshi.events, ...Object.values(kalshi.game)] as KalshiEvent[];
 
+/** Polymarket US markets in the snapshot, one event each. */
+export const polymarketEvents: MarketEvent[] = (polymarketUs.markets as PolymarketUsMarket[]).map(fromPolymarketUsEvent);
+
 /** Every event in the snapshot, Kalshi then Polymarket US. */
-export const events: MarketEvent[] = [
-  ...kalshiEvents.map(fromKalshiEvent),
-  ...(polymarketUs.markets as PolymarketUsMarket[]).map(fromPolymarketUsEvent),
-];
+export const events: MarketEvent[] = [...kalshiEvents.map(fromKalshiEvent), ...polymarketEvents];
 
 function fromPolymarketUsEvent(market: PolymarketUsMarket): MarketEvent {
   const yes = polymarketYesPrice(market) ?? 0;

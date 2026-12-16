@@ -27,7 +27,7 @@ function Ladder({ items }: { items: { id: string; label: string; chance: number;
   return (
     <div className={styles.ladder}>
       {items.map((item) => (
-        <a key={item.id} href="/pick" className={styles.rung}>
+        <a key={item.id} href={`/pick?market=${encodeURIComponent(item.id)}&side=YES`} className={styles.rung}>
           <b>{item.label}</b>
           <span>
             {chance(item.chance)} <Trend last={item.chance} previous={item.previous} size={10} />
@@ -66,7 +66,7 @@ export function GameMarkets({ onPlayer }: { onPlayer: (player: PlayerProps) => v
         <span className="label">Winner</span>
         <div className={styles.twoUp}>
           {lines.winner.map((line) => (
-            <a key={line.id} href="/pick" className={styles.winner}>
+            <a key={line.id} href={`/pick?market=${encodeURIComponent(line.id)}&side=YES`} className={styles.winner}>
               <span>{line.label}</span>
               <b className={styles.big}>
                 {chance(line.chance)} <Trend last={line.chance} previous={line.previous} />

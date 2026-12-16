@@ -27,7 +27,7 @@
 .rung { flex-shrink: 0; min-width: 64px; min-height: 52px; padding: 0 10px; border-radius: 12px; background: var(--raised); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 13px; }
 .rung span { font-size: 12px; color: var(--text-2); display: inline-flex; align-items: center; gap: 3px; }
 
-.tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; flex-shrink: 0; }
 .tab, .tabOn { height: 36px; padding: 0 14px; border-radius: 18px; background: var(--surface); font-size: 13px; font-weight: 600; white-space: nowrap; }
 .tabOn { background: #fff; color: #000; font-weight: 700; }
 .playerRow { display: flex; align-items: center; gap: 10px; text-align: left; min-height: 44px; }
@@ -45,3 +45,6 @@
 .clears { color: var(--yes-text); font-size: 12px; }
 .short { color: var(--text-3); font-size: 12px; }
 .propChance { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; }
+.yesBtn, .noBtn { min-height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+.yesBtn { background: #51b94833; color: var(--yes-text); }
+.noBtn { background: #de3b3d33; color: var(--no-text); }

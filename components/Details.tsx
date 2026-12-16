@@ -19,7 +19,7 @@ function EventOutcomes({ eventId }: { eventId: string }) {
     <section className={styles.panel}>
       <span className="label">{event.oneWinner ? "Outcomes · only one can win" : "Outcomes"}</span>
       {outcomes.map((o) => (
-        <a key={o.id} href="/pick" className={styles.outcomeRow}>
+        <a key={o.id} href={`/pick?market=${encodeURIComponent(o.id)}&side=YES`} className={styles.outcomeRow}>
           <span>{o.name}</span>
           <b>
             {chance(o.chance)} <Trend last={o.chance} previous={o.previous} />

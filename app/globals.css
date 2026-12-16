@@ -23,7 +23,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 /* A phone-sized frame on a laptop; the whole screen on a phone. */
 .stage { min-height: 100dvh; display: flex; align-items: center; justify-content: center; padding: 24px; }
 .phone {
-  position: relative; width: 390px; height: 844px; overflow: hidden;
+  position: relative; width: 390px; height: min(844px, calc(100dvh - 48px)); overflow: hidden;
   background: var(--bg); border-radius: 44px; box-shadow: 0 0 0 10px #1c1c1f, 0 30px 80px #0008;
   display: flex; flex-direction: column;
 }
@@ -41,6 +41,13 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .side { font-size: 12px; font-weight: 800; letter-spacing: 0.5px; padding: 2px 8px; border-radius: 6px; color: #000; }
 .side-yes { background: var(--yes); }
 .side-no { background: var(--no); color: #fff; }
+
+.searchbar {
+  flex-shrink: 0; display: flex; align-items: center; gap: 8px; margin: 8px 16px;
+  height: 40px; padding: 0 12px; border-radius: 12px; background: var(--surface); color: var(--muted);
+}
+.searchbar input { flex: 1; min-width: 0; border: 0; background: none; color: var(--text); font: inherit; font-size: 15px; outline: none; }
+.searchbar input::-webkit-search-cancel-button { filter: invert(1); }
 
 .tabbar {
   height: 84px; flex-shrink: 0; border-top: 1px solid var(--raised); background: var(--bg);
