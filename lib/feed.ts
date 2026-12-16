@@ -1,5 +1,5 @@
 import { catalog } from "./catalog";
-import type { Venue } from "./markets";
+import type { MarketEvent, Outcome, Venue } from "./markets";
 
 export type Side = "YES" | "NO";
 
@@ -39,10 +39,8 @@ export interface FeedCard {
   closeTime: string;
 }
 
-export function toCard(pick: Pick): FeedCard | null {
-  const entry = catalog.get(pick.marketId);
-  if (!entry) return null;
-  const { event, outcome } = entry;
+/** A feed card for a pick on any market, saved or live. */
+export function cardFrom(pick: Pick, event: Omit<MarketEvent, "outcomes">, outcome: Outcome): FeedCard {
   return {
     pick,
     eventId: event.id,
@@ -60,4 +58,10 @@ export function toCard(pick: Pick): FeedCard | null {
     volume24h: outcome.volume24h,
     closeTime: outcome.closeTime,
   };
+}
+
+/** A feed card for a pick on a market in the saved sample. */
+export function toCard(pick: Pick): FeedCard | null {
+  const entry = catalog.get(pick.marketId);
+  return entry ? cardFrom(pick, entry.event, entry.outcome) : null;
 }

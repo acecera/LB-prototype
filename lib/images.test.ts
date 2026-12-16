@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isEventTicker, photoMap } from "./images";
+import { isEventTicker, outcomeImages, photoMap } from "./images";
 
 describe("photoMap", () => {
   it("maps each player's Kalshi code to the image Kalshi gives for it", () => {
@@ -27,5 +27,18 @@ describe("isEventTicker", () => {
     expect(isEventTicker("KXNBAPTS-26DEC15SASCLE")).toBe(true);
     expect(isEventTicker("../../etc")).toBe(false);
     expect(isEventTicker("")).toBe(false);
+  });
+});
+
+describe("outcomeImages", () => {
+  it("maps each market to its image, skipping Kalshi's generic fallback icons", () => {
+    const images = outcomeImages({
+      market_details: [
+        { market_ticker: "KXNBAGAME-26DEC16GSWIND-IND", image_url: "https://assets.kalshi.com/structured_targets/NBA_IND.webp" },
+        { market_ticker: "KXBTCD-26DEC1617-T43499.99", image_url: "https://kalshi-fallback-images.s3.amazonaws.com/structured_icons/price.webp" },
+        { market_ticker: "KXNBAGAME-26DEC16GSWIND-GSW" },
+      ],
+    });
+    expect(images).toEqual(new Map([["KALSHI:KXNBAGAME-26DEC16GSWIND-IND", "https://assets.kalshi.com/structured_targets/NBA_IND.webp"]]));
   });
 });

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense, type ReactNode } from "react";
+import { MenuButton } from "@/components/MenuButton";
 import { SearchBar } from "@/components/SearchBar";
 import { TabBar } from "@/components/TabBar";
 import "./globals.css";
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <div className="stage">
           <div className="phone">
             <main className="screen">{children}</main>
+            <MenuButton />
             <Suspense>
               <SearchBar />
             </Suspense>

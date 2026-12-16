@@ -18,7 +18,10 @@ export function EventDetail({ event }: { event: MarketEvent }) {
       {event.outcomes.map((o, i) => (
         <section key={o.id} className={styles.panel} style={i === 0 ? { outline: "1px solid var(--accent)" } : undefined}>
           <div className={styles.rowBetween}>
-            <b style={{ fontSize: 16 }}>{o.name}</b>
+            <b style={{ fontSize: 16, display: "inline-flex", alignItems: "center", gap: 10 }}>
+              {o.image && <img src={o.image} alt="" style={{ width: 32, height: 32, borderRadius: 16, objectFit: "cover" }} />}
+              {o.name}
+            </b>
             <b className={styles.big}>
               {chance(o.chance)} <Trend last={o.chance} previous={o.previous} />
             </b>

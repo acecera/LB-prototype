@@ -40,6 +40,16 @@ describe("fromKalshiEvent", () => {
     expect(jeffries.previous).toBe(0.995);
     expect(jeffries.volume24h).toBeCloseTo(13890.87);
   });
+  it("shows Kalshi's image for the event's series", () => {
+    expect(fromKalshiEvent({ ...kalshiEvent, series_ticker: "KXSPEAKER" }).image).toBe(
+      "https://assets.kalshi.com/series-images-webp/KXSPEAKER.webp",
+    );
+  });
+
+  it("takes the series from the event ticker when it isn't given", () => {
+    expect(fromKalshiEvent(kalshiEvent).image).toBe("https://assets.kalshi.com/series-images-webp/KXNEXTSPEAKER.webp");
+  });
+
   it("leaves the result empty until the market settles", () => {
     expect(fromKalshiEvent(kalshiEvent).outcomes[0].result).toBeNull();
   });

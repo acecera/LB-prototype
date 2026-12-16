@@ -1,0 +1,97 @@
+{
+  "source": "Sample groups for the prototype",
+  "groups": [
+    {
+      "slug": "sunday-crew",
+      "name": "Sunday Crew",
+      "private": true,
+      "memberCount": 8,
+      "members": [
+        "marcoruiz",
+        "jayo",
+        "samlee",
+        "danaw",
+        "you"
+      ],
+      "pickIds": [
+        "p1",
+        "p3",
+        "p5"
+      ],
+      "leaderboard": [
+        [
+          "jayo",
+          "9-2"
+        ],
+        [
+          "marcoruiz",
+          "7-3"
+        ],
+        [
+          "you",
+          "6-4"
+        ]
+      ],
+      "image": "https://assets.kalshi.com/series-images-webp/KXNFLGAME.webp"
+    },
+    {
+      "slug": "election-watch",
+      "name": "Election Watch",
+      "private": false,
+      "memberCount": 214,
+      "members": [
+        "danaw",
+        "anacosta",
+        "priyas"
+      ],
+      "pickIds": [
+        "p2",
+        "p6"
+      ],
+      "leaderboard": [
+        [
+          "danaw",
+          "12-4"
+        ],
+        [
+          "anacosta",
+          "8-5"
+        ],
+        [
+          "priyas",
+          "5-5"
+        ]
+      ],
+      "image": "https://assets.kalshi.com/series-images-webp/CONTROLH.webp"
+    },
+    {
+      "slug": "soccer-saturdays",
+      "name": "Soccer Saturdays",
+      "private": true,
+      "memberCount": 5,
+      "members": [
+        "priyas",
+        "marcoruiz",
+        "you"
+      ],
+      "pickIds": [
+        "p4"
+      ],
+      "leaderboard": [
+        [
+          "priyas",
+          "4-1"
+        ],
+        [
+          "you",
+          "2-2"
+        ],
+        [
+          "marcoruiz",
+          "1-3"
+        ]
+      ],
+      "image": "https://assets.kalshi.com/series-images-webp/KXMLSGAME.webp"
+    }
+  ]
+}

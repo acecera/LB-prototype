@@ -1,7 +1,9 @@
 "use client";
 
-import { useRef, useState, type PointerEvent } from "react";
+import Link from "next/link";
+import { useEffect, useRef, useState, type PointerEvent } from "react";
 import type { FeedCard } from "@/lib/feed";
+import { loadMyPicks } from "@/lib/my-picks";
 import { subjectOf } from "@/lib/subject";
 import { CardFront } from "./CardFront";
 import { Details } from "./Details";
@@ -13,7 +15,10 @@ const DOUBLE_TAP_MS = 300;
 
 type Overlay = "details" | "profile" | null;
 
-export function Feed({ cards }: { cards: FeedCard[] }) {
+export function Feed({ cards: sample }: { cards: FeedCard[] }) {
+  const [mine, setMine] = useState<FeedCard[]>([]);
+  useEffect(() => setMine(loadMyPicks()), []);
+  const cards = [...mine, ...sample];
   const [index, setIndex] = useState(0);
   const [drag, setDrag] = useState({ x: 0, y: 0 });
   const [overlay, setOverlay] = useState<Overlay>(null);
@@ -98,6 +103,11 @@ export function Feed({ cards }: { cards: FeedCard[] }) {
         <div className={styles.feeds}>
           <span>For you</span>
           <span className={styles.dim}>Following</span>
+          <Link href="/pick" aria-label="New pick" className={styles.newPick}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+          </Link>
         </div>
         <span className={styles.note}>Prototype · real market data from Dec 15</span>
       </div>

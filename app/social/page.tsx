@@ -1,5 +1,5 @@
-import { Soon } from "@/components/Soon";
+import { Social } from "@/components/Social";
 
 export default function SocialPage() {
-  return <Soon title="Social" />;
+  return <Social />;
 }

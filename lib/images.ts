@@ -12,6 +12,15 @@ export function photoMap(metadata: Metadata): Record<string, string> {
   return photos;
 }
 
+/** Each market's own image (a team logo, a player's photo), by outcome id. Kalshi's generic fallback icons are left out. */
+export function outcomeImages(metadata: Metadata): Map<string, string> {
+  const images = new Map<string, string>();
+  for (const market of metadata.market_details ?? []) {
+    if (market.image_url && !market.image_url.includes("fallback")) images.set(`KALSHI:${market.market_ticker}`, market.image_url);
+  }
+  return images;
+}
+
 /** Only real Kalshi event tickers are passed on to Kalshi. */
 export function isEventTicker(value: string): boolean {
   return /^KX[A-Z0-9]+-[A-Z0-9]+$/.test(value);

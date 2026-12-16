@@ -31,7 +31,10 @@ describe("subjectOf", () => {
     expect(subject("POLYMARKET_US:tec-mls-winner-2026-11-07-vwh")).toHaveProperty("image");
   });
 
-  it("falls back to the market with no image", () => {
-    expect(subject("KALSHI:KXNEXTSPEAKER-31-HJEF")).toEqual({ kind: "market", image: undefined });
+  it("falls back to the market, with its series image", () => {
+    expect(subject("KALSHI:KXNEXTSPEAKER-31-HJEF")).toEqual({
+      kind: "market",
+      image: "https://assets.kalshi.com/series-images-webp/KXNEXTSPEAKER.webp",
+    });
   });
 });

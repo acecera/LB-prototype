@@ -11,6 +11,8 @@ export interface Outcome {
   volume24h: number | null;
   closeTime: string;
   result: "yes" | "no" | null;
+  /** The outcome's own image, such as a team logo. */
+  image?: string;
 }
 
 export interface MarketEvent {
@@ -39,18 +41,22 @@ export interface KalshiMarket {
   volume_fp: string;
   volume_24h_fp: string;
   close_time: string;
+  occurrence_datetime?: string;
   status: string;
   result: string;
 }
 
 export interface KalshiEvent {
   event_ticker: string;
+  series_ticker?: string;
   title: string;
   sub_title: string;
   category: string;
   mutually_exclusive: boolean;
   markets: KalshiMarket[];
 }
+
+const kalshiImage = (series: string) => `https://assets.kalshi.com/series-images-webp/${series}.webp`;
 
 export function fromKalshiEvent(event: KalshiEvent): MarketEvent {
   return {
@@ -60,6 +66,7 @@ export function fromKalshiEvent(event: KalshiEvent): MarketEvent {
     subtitle: event.sub_title,
     category: event.category,
     oneWinner: event.mutually_exclusive,
+    image: kalshiImage(event.series_ticker ?? event.event_ticker.split("-")[0]),
     outcomes: event.markets.map((m) => ({
       id: `KALSHI:${m.ticker}`,
       name: m.yes_sub_title,
