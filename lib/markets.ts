@@ -22,6 +22,8 @@ export interface MarketEvent {
   oneWinner: boolean;
   image?: string;
   outcomes: Outcome[];
+  /** Total 24h volume, kept when the outcome list is trimmed. */
+  volume24h?: number;
 }
 
 const num = (value: string | number | null | undefined): number => Number(value ?? 0);

@@ -39,7 +39,7 @@ function EventCard({ event }: { event: MarketEvent }) {
   return (
     <Link href={`/explore/${eventSlug(event.id)}`} className={styles.card}>
       <span className="label">
-        {event.venue} · {categoryOf(event.category) ?? event.category} · {event.outcomes.length} {event.outcomes.length === 1 ? "outcome" : "outcomes"}
+        {event.venue} · {categoryOf(event.category) ?? event.category}
       </span>
       <b className={styles.title}>{event.title}</b>
       {event.outcomes.slice(0, 2).map((o, i) => (

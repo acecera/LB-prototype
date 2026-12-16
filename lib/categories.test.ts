@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { CATEGORIES, categoryOf, explore } from "./categories";
+import { CATEGORIES, categoryOf, explore, SOURCES } from "./categories";
 import type { MarketEvent } from "./markets";
 
 const event = (title: string, category: string, volume24h: number, outcome = "Yes"): MarketEvent => ({
@@ -40,6 +40,15 @@ describe("categories", () => {
     expect(categoryOf("Companies")).toBe("Financials");
     expect(categoryOf("Transportation")).toBeNull();
   });
+
+  it("puts every Kalshi category behind a tab", () => {
+    const kalshi = [
+      "Business", "Climate and Weather", "Commodities", "Companies", "Crypto", "Economics", "Elections",
+      "Entertainment", "Financials", "Health", "Mentions", "Politics", "Science and Technology", "Social", "Sports",
+    ];
+    expect(Object.values(SOURCES).flat().sort()).toEqual(kalshi);
+    expect(kalshi.every((name) => categoryOf(name) !== null)).toBe(true);
+  });
 });
 
 describe("explore", () => {
@@ -56,6 +65,11 @@ describe("explore", () => {
   it("searches titles and outcomes in the chosen category", () => {
     expect(titles(explore(list, "spurs", "Sports"))).toEqual(["NBA champion"]);
     expect(titles(explore(list, "bitcoin", "Sports"))).toEqual([]);
+  });
+
+  it("ranks by an event's own 24h volume when it has one", () => {
+    const ranked = explore([{ ...event("A", "Sports", 1), volume24h: 500 }, event("B", "Sports", 100)], "", "Sports");
+    expect(titles(ranked)).toEqual(["A", "B"]);
   });
 
   it("searches everything from For you", () => {

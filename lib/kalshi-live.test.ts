@@ -1,39 +1,79 @@
 import { describe, expect, it } from "vitest";
 import kalshi from "@/data/kalshi.json";
-import { kalshiEvent, openKalshiEvents } from "./kalshi-live";
+import { kalshiEvent, kalshiExplore } from "./kalshi-live";
 
-const [speaker, pvsnp] = kalshi.events;
+const speaker = kalshi.events[1];
 
-describe("openKalshiEvents", () => {
-  it("follows the cursor up to the page limit", async () => {
-    const urls: string[] = [];
-    const pages = [{ events: [speaker], cursor: "c1" }, { events: [pvsnp], cursor: "c2" }, { events: [speaker], cursor: "" }];
-    const events = await openKalshiEvents(async (url) => {
-      urls.push(url);
-      return pages[urls.length - 1];
-    }, 2);
-    expect(events.map((e) => e.title)).toEqual([speaker.title, pvsnp.title]);
-    expect(urls[0]).toContain("status=open");
-    expect(urls[0]).toContain("with_nested_markets=true");
-    expect(urls[1]).toContain("cursor=c1");
+// One fake event per series ticker, with as many markets as asked.
+const eventFor = (series: string, n = 3) => ({
+  ...speaker,
+  event_ticker: `${series}-1`,
+  title: `${series} event`,
+  markets: Array.from({ length: n }, (_, i) => ({
+    ...speaker.markets[0],
+    ticker: `${series}-M${i}`,
+    yes_sub_title: `${series} outcome ${i}`,
+    last_price_dollars: String((i + 1) / 100),
+    volume_24h_fp: "10",
+  })),
+});
+
+// Fake Kalshi: series lists by category, one open event per series.
+function fakeKalshi(series: Record<string, [string, number][]>, failing: string[] = []) {
+  const urls: string[] = [];
+  const get = async (url: string) => {
+    urls.push(url);
+    const params = new URL(url).searchParams;
+    if (url.includes("/series?")) {
+      const category = params.get("category")!;
+      if (failing.includes(category)) throw new Error("down");
+      return { series: (series[category] ?? []).map(([ticker, volume]) => ({ ticker, volume_fp: String(volume) })) };
+    }
+    const ticker = params.get("series_ticker")!;
+    return { events: [eventFor(ticker, ticker === "BIG" ? 40 : 3)], cursor: "" };
+  };
+  return { get, urls };
+}
+
+const titles = (events: { title: string }[]) => events.map((e) => e.title).sort();
+
+describe("kalshiExplore", () => {
+  it("takes each tab's most traded series across its Kalshi categories", async () => {
+    const series: Record<string, [string, number][]> = {
+      Entertainment: Array.from({ length: 6 }, (_, i): [string, number] => [`ENT${i}`, 100 - i]),
+      Social: [["SOC0", 99.5], ["SOC1", 1], ["SOC2", 0.5]],
+    };
+    const { get } = fakeKalshi(series);
+    const events = await kalshiExplore(get);
+    expect(titles(events)).toEqual(
+      ["ENT0", "ENT1", "ENT2", "ENT3", "ENT4", "ENT5", "SOC0", "SOC1"].map((t) => `${t} event`),
+    );
   });
 
-  it("keeps the pages it got when a later page fails", async () => {
-    let calls = 0;
-    const events = await openKalshiEvents(async () => {
-      if (calls++ === 0) return { events: [speaker], cursor: "c1" };
-      throw new Error("down");
-    });
-    expect(events).toHaveLength(1);
+  it("asks for open events with their markets, two per series", async () => {
+    const { get, urls } = fakeKalshi({ Crypto: [["BTC", 5]] });
+    await kalshiExplore(get);
+    const call = urls.find((u) => u.includes("series_ticker=BTC"))!;
+    expect(call).toContain("status=open");
+    expect(call).toContain("with_nested_markets=true");
+    expect(call).toContain("limit=2");
+  });
+
+  it("keeps an event's six likeliest outcomes and its full 24h volume", async () => {
+    const { get } = fakeKalshi({ Crypto: [["BIG", 5]] });
+    const [big] = await kalshiExplore(get);
+    expect(big.outcomes).toHaveLength(6);
+    expect(big.outcomes[0].name).toBe("BIG outcome 39");
+    expect(big.volume24h).toBe(400);
+  });
+
+  it("skips categories Kalshi fails on", async () => {
+    const { get } = fakeKalshi({ Crypto: [["BTC", 5]], Mentions: [["SAY", 9]] }, ["Mentions"]);
+    expect(titles(await kalshiExplore(get))).toEqual(["BTC event"]);
   });
 
   it("returns nothing when Kalshi can't be reached", async () => {
-    expect(await openKalshiEvents(async () => { throw new Error("down"); })).toEqual([]);
-  });
-
-  it("skips events with no markets", async () => {
-    const events = await openKalshiEvents(async () => ({ events: [{ ...speaker, markets: [] }], cursor: "" }));
-    expect(events).toEqual([]);
+    expect(await kalshiExplore(async () => { throw new Error("down"); })).toEqual([]);
   });
 });
 
