@@ -1,5 +1,6 @@
 import { catalog } from "./catalog";
 import type { MarketEvent, Outcome, Venue } from "./markets";
+import type { Leg } from "./slip";
 
 export type Side = "YES" | "NO";
 
@@ -37,6 +38,10 @@ export interface FeedCard {
   volume: number;
   volume24h: number | null;
   closeTime: string;
+  /** Every leg of a multi-leg pick; absent for a single pick. */
+  legs?: Leg[];
+  /** What a play pays if the pick hits, for picks made from the slip. */
+  payout?: { stake: number; payout: number; profit: number };
 }
 
 /** A feed card for a pick on any market, saved or live. */

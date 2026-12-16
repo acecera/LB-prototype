@@ -2,8 +2,7 @@
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
-import { isMenuPage } from "@/lib/menu";
-import { searchHref } from "@/lib/nav";
+import { hidesChrome, searchHref } from "@/lib/nav";
 
 /** Pinned above the tab bar on every page. Filters Explore as you type; elsewhere, Enter opens Explore. */
 export function SearchBar() {
@@ -11,7 +10,7 @@ export function SearchBar() {
   const path = usePathname();
   const onExplore = path === "/explore";
   const [query, setQuery] = useState(useSearchParams().get("q") ?? "");
-  if (isMenuPage(path)) return null;
+  if (hidesChrome(path)) return null;
 
   return (
     <form

@@ -1,29 +1,20 @@
-import Link from "next/link";
-import { PickForm } from "@/components/PickForm";
+import { PickFlow } from "@/components/PickFlow";
 import { catalog } from "@/lib/catalog";
+import type { Side } from "@/lib/feed";
 import { kalshiMarket } from "@/lib/kalshi-live";
+import { legFrom, type Leg } from "@/lib/slip";
 
-async function findMarket(id: string) {
+/** The market a Yes/No button pointed at, from the saved sample or live from Kalshi. */
+async function incomingLeg(id: string, side: Side): Promise<Leg | undefined> {
   const saved = catalog.get(id);
-  if (saved) return saved;
-  if (!id.startsWith("KALSHI:")) return null;
+  if (saved) return legFrom(saved.event, saved.outcome, side);
+  if (!id.startsWith("KALSHI:")) return undefined;
   const live = await kalshiMarket(id.slice("KALSHI:".length));
-  if (!live) return null;
-  const { outcomes, ...event } = live.event;
-  return { event, outcome: live.outcome };
+  return live ? legFrom(live.event, live.outcome, side) : undefined;
 }
 
 export default async function PickPage({ searchParams }: { searchParams: Promise<{ market?: string; side?: string }> }) {
-  const { market = "", side } = await searchParams;
-  const found = market ? await findMarket(market) : null;
-  if (!found) {
-    return (
-      <div style={{ padding: "56px 16px", display: "flex", flexDirection: "column", gap: 12 }}>
-        <h1 style={{ margin: 0, fontSize: 24, fontWeight: 800 }}>New pick</h1>
-        <p style={{ margin: 0, color: "var(--text-2)" }}>Choose a market first, then tap Yes or No.</p>
-        <Link href="/explore" style={{ color: "var(--accent)", fontWeight: 700 }}>Browse markets on Explore ›</Link>
-      </div>
-    );
-  }
-  return <PickForm event={found.event} outcome={found.outcome} side={side === "NO" ? "NO" : "YES"} />;
+  const { market, side } = await searchParams;
+  const incoming = market ? await incomingLeg(market, side === "NO" ? "NO" : "YES") : undefined;
+  return <PickFlow incoming={incoming} />;
 }

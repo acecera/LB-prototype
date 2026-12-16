@@ -3,8 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import type { ReactNode } from "react";
-import { isMenuPage } from "@/lib/menu";
-import { isActive, TABS } from "@/lib/nav";
+import { hidesChrome, isActive, TABS } from "@/lib/nav";
 
 const ICONS: Record<string, ReactNode> = {
   Feed: <rect x="5" y="3" width="14" height="18" rx="3" />,
@@ -16,7 +15,7 @@ const ICONS: Record<string, ReactNode> = {
 
 export function TabBar() {
   const path = usePathname();
-  if (isMenuPage(path)) return null;
+  if (hidesChrome(path)) return null;
   return (
     <nav className="tabbar" aria-label="Main">
       {TABS.map((tab) => (

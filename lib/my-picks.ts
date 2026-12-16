@@ -1,12 +1,12 @@
 import type { FeedCard, Pick as PickData, Side } from "./feed";
+import { browserStorage, readList, writeList, type Storage } from "./storage";
 
 export const MAX_REASON = 280;
 const KEY = "luckbox.myPicks";
 const KEPT = 50;
 
-type Storage = Pick<globalThis.Storage, "getItem" | "setItem">;
-
-export const canPost = (reason: string) => reason.trim().length > 0 && reason.trim().length <= MAX_REASON;
+/** The reason is optional; when given, it fits on the card. */
+export const canPost = (reason: string) => reason.trim().length <= MAX_REASON;
 
 export function newPick(p: { marketId: string; side: Side; reason: string; price: number; now: number }): PickData {
   return {
@@ -22,28 +22,9 @@ export function newPick(p: { marketId: string; side: Side; reason: string; price
 
 export const addPick = (list: FeedCard[], card: FeedCard) => [card, ...list].slice(0, KEPT);
 
-const browserStorage = (): Storage | undefined => {
-  try {
-    return globalThis.localStorage;
-  } catch {
-    return undefined;
-  }
-};
-
 /** Your posted picks, newest first. Kept in this browser only until there's a backend. */
-export function loadMyPicks(storage: Storage | undefined = browserStorage()): FeedCard[] {
-  try {
-    const saved = JSON.parse(storage?.getItem(KEY) ?? "[]");
-    return Array.isArray(saved) ? saved : [];
-  } catch {
-    return [];
-  }
-}
+export const loadMyPicks = (storage: Storage | undefined = browserStorage()) => readList<FeedCard>(KEY, storage);
 
 export function saveMyPick(card: FeedCard, storage: Storage | undefined = browserStorage()) {
-  try {
-    storage?.setItem(KEY, JSON.stringify(addPick(loadMyPicks(storage), card)));
-  } catch {
-    // Storage full or blocked: the pick just isn't kept.
-  }
+  writeList(KEY, addPick(loadMyPicks(storage), card), storage);
 }

@@ -3,7 +3,9 @@
 import { useState } from "react";
 import { events } from "@/lib/catalog";
 import type { FeedCard } from "@/lib/feed";
-import { chance } from "@/lib/format";
+import { cents, chance } from "@/lib/format";
+import { money, signedMoney } from "@/lib/portfolio";
+import { priceOf, type Leg } from "@/lib/slip";
 import type { PlayerProps } from "@/lib/game";
 import type { Subject } from "@/lib/subject";
 import { GameMarkets, GameMatchup } from "./GameDetails";
@@ -25,6 +27,24 @@ function EventOutcomes({ eventId }: { eventId: string }) {
             {chance(o.chance)} <Trend last={o.chance} previous={o.previous} />
           </b>
         </a>
+      ))}
+    </section>
+  );
+}
+
+function Legs({ legs }: { legs: Leg[] }) {
+  return (
+    <section className={styles.panel}>
+      <span className="label">{legs.length} legs · all must hit</span>
+      {legs.map((leg) => (
+        <div key={leg.marketId} className={styles.outcomeRow}>
+          <span>
+            <span className={`side ${leg.side === "YES" ? "side-yes" : "side-no"}`}>{leg.side}</span> {leg.outcome}
+            <br />
+            <span className={styles.muted}>{leg.question}</span>
+          </span>
+          <b>{cents(priceOf(leg))}</b>
+        </div>
       ))}
     </section>
   );
@@ -58,12 +78,30 @@ export function Details({ card, subject, onClose }: { card: FeedCard; subject: S
           </div>
         </section>
 
-        {isGame ? <GameMarkets onPlayer={setPlayer} /> : <EventOutcomes eventId={card.eventId} />}
+        {card.payout && (
+          <section className={styles.panel}>
+            <div className={styles.rowBetween}>
+              <span className="label">{money(card.payout.stake)} play pays</span>
+              <b className={styles.big}>{money(card.payout.payout)}</b>
+            </div>
+            <span className={styles.muted}>{signedMoney(card.payout.profit)} if it hits · estimate from prices when posted</span>
+          </section>
+        )}
 
-        <section className={styles.panel}>
-          <span className="label">Why {pick.trader.name.split(" ")[0]} picked it</span>
-          <p className={styles.why}>{pick.reason}</p>
-        </section>
+        {card.legs ? (
+          <Legs legs={card.legs} />
+        ) : isGame ? (
+          <GameMarkets onPlayer={setPlayer} />
+        ) : (
+          <EventOutcomes eventId={card.eventId} />
+        )}
+
+        {pick.reason && (
+          <section className={styles.panel}>
+            <span className="label">Why {pick.trader.name.split(" ")[0]} picked it</span>
+            <p className={styles.why}>{pick.reason}</p>
+          </section>
+        )}
       </div>
       {player && <PlayerSheet player={player} onClose={() => setPlayer(null)} />}
     </div>

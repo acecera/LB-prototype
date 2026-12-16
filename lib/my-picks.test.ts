@@ -14,9 +14,9 @@ const memoryStorage = () => {
 };
 
 describe("canPost", () => {
-  it("needs a reason of up to 280 characters", () => {
-    expect(canPost("")).toBe(false);
-    expect(canPost("   ")).toBe(false);
+  it("takes an optional reason of up to 280 characters", () => {
+    expect(canPost("")).toBe(true);
+    expect(canPost("   ")).toBe(true);
     expect(canPost("He has the votes.")).toBe(true);
     expect(canPost("x".repeat(MAX_REASON))).toBe(true);
     expect(canPost("x".repeat(MAX_REASON + 1))).toBe(false);

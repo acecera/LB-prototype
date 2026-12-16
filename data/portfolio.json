@@ -1,0 +1,57 @@
+{
+  "source": "Sample portfolio for the prototype, until accounts connect through Apex",
+  "cash": 2410,
+  "credit": 50,
+  "positions": [
+    {
+      "id": "pos1",
+      "marketId": "KALSHI:KXNEXTSPEAKER-31-HJEF",
+      "side": "YES",
+      "contracts": 120,
+      "avgPrice": 0.95,
+      "status": "open"
+    },
+    {
+      "id": "pos2",
+      "marketId": "KALSHI:KXWC-30-ESP",
+      "side": "YES",
+      "contracts": 150,
+      "avgPrice": 0.12,
+      "status": "open"
+    },
+    {
+      "id": "pos3",
+      "marketId": "KALSHI:KXPNP-32-29JAN01",
+      "side": "NO",
+      "contracts": 200,
+      "avgPrice": 0.4,
+      "status": "open"
+    },
+    {
+      "id": "pos4",
+      "marketId": "KALSHI:KXNBAPTS-26DEC15SASCLE-SASVWEMBANYAMA1-30",
+      "side": "YES",
+      "contracts": 40,
+      "avgPrice": 0.55,
+      "status": "closed",
+      "exitPrice": 1
+    },
+    {
+      "id": "pos5",
+      "marketId": "KALSHI:KXNBASPREAD-26DEC15SASCLE-SAS6",
+      "side": "NO",
+      "contracts": 60,
+      "avgPrice": 0.5,
+      "status": "closed",
+      "exitPrice": 0
+    },
+    {
+      "id": "pos6",
+      "marketId": "KALSHI:KXWC-30-FRA",
+      "side": "YES",
+      "contracts": 100,
+      "avgPrice": 0.1,
+      "status": "pending"
+    }
+  ]
+}

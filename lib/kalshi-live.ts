@@ -13,9 +13,10 @@ const RETRIES = 3;
 
 type GetJson = (url: string) => Promise<any>;
 
-// Some series lists are several MB, too big for Next's data cache; the Explore page itself is cached instead.
+// Cached for five minutes. Don't use cache: "no-store" here: it makes every page that calls Kalshi dynamic,
+// so each visit would redo the whole crawl. Series lists over 2 MB just aren't kept by Next's data cache.
 const getJson: GetJson = async (url) => {
-  const res = await fetch(url, { cache: "no-store" });
+  const res = await fetch(url, { next: { revalidate: 300 } });
   if (!res.ok) throw new Error(`Kalshi ${res.status}`);
   return res.json();
 };

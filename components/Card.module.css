@@ -19,3 +19,8 @@
 .avatar { width: 36px; height: 36px; border-radius: 18px; object-fit: cover; }
 .name { font-size: 15px; font-weight: 700; }
 .city { font-size: 12px; letter-spacing: 0.8px; color: var(--text-2); text-transform: uppercase; }
+
+.legs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 17px; font-weight: 700; }
+.legs li { display: flex; align-items: center; gap: 8px; }
+.payout { margin: 0; font-size: 14px; color: var(--text-2); }
+.payout b { color: var(--yes-text); }

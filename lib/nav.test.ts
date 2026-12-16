@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isActive, searchHref, TABS } from "./nav";
+import { hidesChrome, isActive, searchHref, TABS } from "./nav";
 
 describe("nav", () => {
   it("has the five tabs in order", () => {
@@ -20,5 +20,13 @@ describe("nav", () => {
     expect(searchHref(" spurs ")).toBe("/explore?q=spurs");
     expect(searchHref("next speaker")).toBe("/explore?q=next+speaker");
     expect(searchHref("  ")).toBe("/explore");
+  });
+
+  it("hides the search bar, tab bar and menu button on full-screen flows", () => {
+    expect(hidesChrome("/pick")).toBe(true);
+    expect(hidesChrome("/menu")).toBe(true);
+    expect(hidesChrome("/menu/watchlist")).toBe(true);
+    expect(hidesChrome("/explore")).toBe(false);
+    expect(hidesChrome("/pickles")).toBe(false);
   });
 });
